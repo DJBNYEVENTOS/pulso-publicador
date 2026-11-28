@@ -2,23 +2,23 @@
   "id": "pn-reel-butterfly",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-11-28T13:46:36.779Z",
+  "actualizado": "2026-11-28T20:01:15.530Z",
   "duracion": 17.6,
   "instagram": {
-    "views": 974,
-    "reach": 876,
+    "views": 978,
+    "reach": 879,
     "likes": 22,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 6609,
-    "ig_reels_video_view_total_time": 5757055
+    "ig_reels_avg_watch_time": 6616,
+    "ig_reels_video_view_total_time": 5782650
   },
   "facebook": {},
   "derivados": {
     "vistoPromedioInstagram": 37.6,
-    "interaccionInstagram": 2.85,
-    "vistas": 974
+    "interaccionInstagram": 2.84,
+    "vistas": 978
   }
 }

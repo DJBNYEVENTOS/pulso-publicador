@@ -2,7 +2,7 @@
   "id": "pn-h-posadas-2",
   "marca": "bny",
   "formato": "Historia",
-  "actualizado": "2026-11-28T13:46:32.785Z",
+  "actualizado": "2026-11-28T20:01:13.509Z",
   "duracion": null,
   "instagram": {
     "views": 98,
@@ -14,5 +14,6 @@
   "derivados": {
     "interaccionInstagram": 0,
     "vistas": 98
-  }
+  },
+  "vacio": true
 }
