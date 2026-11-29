@@ -2,11 +2,11 @@
   "id": "p20261119-invitaciones-1",
   "marca": "invitaciones",
   "formato": "Carrusel",
-  "actualizado": "2026-11-28T23:46:15.524Z",
+  "actualizado": "2026-11-29T06:01:25.273Z",
   "duracion": null,
   "instagram": {
-    "views": 130,
-    "reach": 69,
+    "views": 131,
+    "reach": 70,
     "likes": 1,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 5.8,
-    "vistas": 130
+    "interaccionInstagram": 5.71,
+    "vistas": 131
   }
 }
