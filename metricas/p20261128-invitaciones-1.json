@@ -2,11 +2,11 @@
   "id": "p20261128-invitaciones-1",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2026-11-28T19:01:41.489Z",
+  "actualizado": "2026-11-29T01:02:14.938Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 17,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -15,6 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 0,
+    "vistas": 17
   }
 }
