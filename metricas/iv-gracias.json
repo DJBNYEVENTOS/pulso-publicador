@@ -2,11 +2,11 @@
   "id": "iv-gracias",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2026-11-29T16:16:17.384Z",
+  "actualizado": "2026-11-29T22:31:19.490Z",
   "duracion": null,
   "instagram": {
-    "views": 90,
-    "reach": 58,
+    "views": 91,
+    "reach": 59,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 6.9,
-    "vistas": 90
+    "interaccionInstagram": 6.78,
+    "vistas": 91
   }
 }
