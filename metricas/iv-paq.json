@@ -2,11 +2,11 @@
   "id": "iv-paq",
   "marca": "invitaciones",
   "formato": "Carrusel",
-  "actualizado": "2026-11-29T03:46:28.858Z",
+  "actualizado": "2026-11-29T10:01:34.987Z",
   "duracion": null,
   "instagram": {
-    "views": 68,
-    "reach": 21,
+    "views": 69,
+    "reach": 22,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 4.76,
-    "vistas": 68
+    "interaccionInstagram": 4.55,
+    "vistas": 69
   }
 }

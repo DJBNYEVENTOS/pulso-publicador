@@ -2,11 +2,11 @@
   "id": "iv-xv",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2026-11-29T03:46:37.787Z",
+  "actualizado": "2026-11-29T10:01:42.518Z",
   "duracion": null,
   "instagram": {
-    "views": 134,
-    "reach": 82,
+    "views": 135,
+    "reach": 83,
     "likes": 2,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 4.88,
-    "vistas": 134
+    "interaccionInstagram": 4.82,
+    "vistas": 135
   }
 }

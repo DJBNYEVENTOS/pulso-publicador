@@ -2,23 +2,23 @@
   "id": "iv-reel-lanzamiento",
   "marca": "invitaciones",
   "formato": "Reel",
-  "actualizado": "2026-11-29T03:46:32.468Z",
+  "actualizado": "2026-11-29T10:01:38.245Z",
   "duracion": 16.2,
   "instagram": {
-    "views": 222,
-    "reach": 179,
+    "views": 223,
+    "reach": 180,
     "likes": 2,
     "comments": 0,
     "shares": 2,
     "saved": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 2742,
-    "ig_reels_video_view_total_time": 532112
+    "ig_reels_avg_watch_time": 2758,
+    "ig_reels_video_view_total_time": 537985
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 16.9,
-    "interaccionInstagram": 4.47,
-    "vistas": 222
+    "vistoPromedioInstagram": 17,
+    "interaccionInstagram": 4.44,
+    "vistas": 223
   }
 }

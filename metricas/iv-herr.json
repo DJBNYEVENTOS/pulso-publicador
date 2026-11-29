@@ -2,11 +2,11 @@
   "id": "iv-herr",
   "marca": "invitaciones",
   "formato": "Carrusel",
-  "actualizado": "2026-11-29T03:46:24.006Z",
+  "actualizado": "2026-11-29T10:01:30.574Z",
   "duracion": null,
   "instagram": {
-    "views": 53,
-    "reach": 22,
+    "views": 54,
+    "reach": 23,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 4.55,
-    "vistas": 53
+    "interaccionInstagram": 4.35,
+    "vistas": 54
   }
 }
