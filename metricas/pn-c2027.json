@@ -2,11 +2,11 @@
   "id": "pn-c2027",
   "marca": "bny",
   "formato": "Carrusel",
-  "actualizado": "2026-11-30T17:18:42.255Z",
+  "actualizado": "2026-11-30T23:32:17.172Z",
   "duracion": null,
   "instagram": {
-    "views": 118,
-    "reach": 54,
+    "views": 120,
+    "reach": 55,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 3.7,
-    "vistas": 118
+    "interaccionInstagram": 3.64,
+    "vistas": 120
   }
 }
