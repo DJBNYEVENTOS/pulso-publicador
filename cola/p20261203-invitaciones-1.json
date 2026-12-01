@@ -1,0 +1,48 @@
+{
+  "id": "p20261203-invitaciones-1",
+  "marca": "invitaciones",
+  "fecha": "2026-12-03",
+  "hora": "20:00",
+  "formato": "Reel",
+  "gancho": "Faltan 15 días para tu boda y tu tía todavía no confirma.",
+  "texto": "Faltan 15 días para tu boda y tu tía todavía no confirma.\n\nTu mamá ya le habló dos veces. Tú tienes que entregar el número al banquete el viernes.\n\nCon Invitaciones BNY, cada familia recibe su invitación por WhatsApp con su nombre y sus pases, confirma en un toque y tú ves en tu panel quién la abrió y quién ya dijo que sí. Los recordatorios salen solos.\n\nTú solo eliges el vestido. La lista se arma sola.\n\nTus invitaciones, como las imaginas.\nElige tu modelo: Escríbenos por WhatsApp: 786 162 8600 · invitacionesbny.netlify.app",
+  "textos": {
+    "instagram": "Faltan 15 días para tu boda y tu tía todavía no confirma.\n\nTu mamá ya le habló dos veces. Tú tienes que entregar el número al banquete el viernes.\n\nCon Invitaciones BNY, cada familia recibe su invitación por WhatsApp con su nombre y sus pases, confirma en un toque y tú ves en tu panel quién la abrió y quién ya dijo que sí. Los recordatorios salen solos.\n\nTú solo eliges el vestido. La lista se arma sola.\n\nTus invitaciones, como las imaginas.\nElige tu modelo: Escríbenos por WhatsApp: 786 162 8600 · invitacionesbny.netlify.app",
+    "facebook": "Faltan 15 días para tu boda y tu tía todavía no confirma.\n\nCon Invitaciones BNY, cada familia recibe su invitación por WhatsApp con su nombre y sus pases, confirma en un toque y tú ves en tu panel quién la abrió y quién ya dijo que sí. Los recordatorios salen solos.\n\nTus invitaciones, como las imaginas.\nElige tu modelo: Escríbenos por WhatsApp: 786 162 8600 · invitacionesbny.netlify.app",
+    "tiktok": "",
+    "linkedin": "",
+    "threads": "Faltan 15 días para tu boda y tu tía todavía no confirma. Con Invitaciones BNY cada familia confirma en un toque y tú ves en tu panel quién ya dijo que sí. ¿A quién te toca perseguir a ti?",
+    "youtube": ""
+  },
+  "hashtags": "#InvitacionesBNY #InvitacionDigital #BNYEventos #BodasMichoacan #NoviosMexico",
+  "titular": "Deja de perseguir confirmaciones",
+  "subtitulo": "Cada familia confirma en un toque. Tú lo ves en tu panel.",
+  "cta": "Elige tu modelo",
+  "plantilla": "impacto",
+  "guion": "Identidad fija Invitaciones (#1F2328, #C2186A, #F8F7F4, #8E9399; Cormorant Garamond / Jost; logo sin cambios). Fondo marfil, celular centrado mostrando la invitación y el panel de confirmaciones; acento magenta solo en el botón 'Confirmar'. Música libre de derechos: piano ligero.",
+  "escenas": [
+    {
+      "titular": "Faltan 15 días para tu boda",
+      "subtitulo": "Y tu tía todavía no confirma"
+    },
+    {
+      "titular": "El banquete pide el número el viernes",
+      "subtitulo": "Tu mamá ya le habló dos veces"
+    },
+    {
+      "titular": "Su invitación llega con su nombre",
+      "subtitulo": "Y sus pases, por WhatsApp"
+    },
+    {
+      "titular": "Confirma en un toque",
+      "subtitulo": "Tú lo ves en tu panel"
+    },
+    {
+      "titular": "Tú eliges el vestido. La lista, sola.",
+      "subtitulo": "invitacionesbny.netlify.app",
+      "final": true,
+      "cta": "Elige tu modelo"
+    }
+  ],
+  "estado": "listo"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "p20261201-invitaciones-1",
+  "marca": "invitaciones",
+  "fecha": "2026-12-01",
+  "hora": "20:00",
+  "formato": "Reel",
+  "gancho": "Antes del vals, antes del vestido: lo primero que verán de sus XV.",
+  "texto": "Antes del vals, antes del vestido, antes de la entrada: esto es lo primero que verán de sus XV.\n\nLlega por WhatsApp con el nombre de cada familia y sus pases.\nSe abre un sobre de lujo con lacre y empieza a sonar su canción.\nSu galería, su fecha y la cuenta regresiva, en un solo lugar.\n\nY tú, sin preguntar a nadie: en el panel ves quién la abrió y quién ya confirmó. Los recordatorios por WhatsApp hacen el resto.\n\nSu invitación, tan especial como ella. 💗\n\nPremium (sobre con lacre, música, galería y video): $1,790 más IVA, un solo pago por evento.\nEsencial: $990 más IVA. Con el DJ de BNY Eventos, Gala al precio de Premium.\nElige tu modelo: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+  "textos": {
+    "facebook": "Antes del vals, antes del vestido, antes de la entrada: esto es lo primero que verán de sus XV.\n\nLlega por WhatsApp con el nombre de cada familia. Se abre un sobre de lujo con lacre y suena su canción. Y tú ves en el panel quién ya confirmó, sin perseguir a nadie.\n\nSu invitación, tan especial como ella. 💗\n\nPremium: $1,790 más IVA · Esencial: $990 más IVA. Con el DJ de BNY Eventos, Gala al precio de Premium.\nElige tu modelo: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+    "instagram": "Antes del vals, antes del vestido, antes de la entrada: esto es lo primero que verán de sus XV.\n\nLlega por WhatsApp con el nombre de cada familia y sus pases.\nSe abre un sobre de lujo con lacre y empieza a sonar su canción.\nSu galería, su fecha y la cuenta regresiva, en un solo lugar.\n\nY tú, sin preguntar a nadie: en el panel ves quién la abrió y quién ya confirmó. Los recordatorios por WhatsApp hacen el resto.\n\nSu invitación, tan especial como ella. 💗\n\nPremium (sobre con lacre, música, galería y video): $1,790 más IVA, un solo pago por evento.\nEsencial: $990 más IVA. Con el DJ de BNY Eventos, Gala al precio de Premium.\nElige tu modelo: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+    "linkedin": "Para una familia que organiza unos XV años, la invitación es el primer contacto de los invitados con la fiesta. Una invitación digital personalizada, con confirmación en un toque y panel de asistencia, resuelve también el trabajo más pesado: saber quién viene.",
+    "threads": "Antes del vals y del vestido, sus invitados verán primero su invitación: un sobre con lacre que se abre, su canción sonando y su nombre. Y tú sabiendo quién confirmó sin mandar un solo «¿vienes?». ¿Ya tienen canción para sus XV?",
+    "tiktok": "Lo primero que verán de sus XV: un sobre con lacre, su canción y su nombre. Su invitación, tan especial como ella.",
+    "youtube": "Invitación digital de XV años: sobre con lacre, música, galería y confirmación por WhatsApp. Invitaciones BNY."
+  },
+  "hashtags": "#InvitacionesBNY #InvitacionDigital #XVAños #BNYEventos #FiestaEnVivo",
+  "titular": "Lo primero que verán de ella",
+  "subtitulo": "Su nombre, su canción y un sobre con lacre.",
+  "cta": "Elige tu modelo",
+  "plantilla": "impacto",
+  "guion": "Identidad fija Invitaciones BNY (#1F2328, #C2186A, #F8F7F4, #8E9399; Cormorant Garamond/Jost; logo sin cambios). Fondo marfil, la invitación siempre dentro de un celular: escena 3 con el sobre con lacre abriéndose en pantalla. Sin fotos de niñas ni invitados reales, sin personajes de terceros. Precios solo en el texto, nunca en escenas. Música libre de derechos suave y luminosa.",
+  "escenas": [
+    {
+      "subtitulo": "Antes del vals y del vestido",
+      "titular": "Lo primero que verán de sus XV"
+    },
+    {
+      "subtitulo": "Y sus pases, por WhatsApp",
+      "titular": "Llega con el nombre de cada familia"
+    },
+    {
+      "subtitulo": "Y empieza a sonar su canción",
+      "titular": "Se abre un sobre con lacre"
+    },
+    {
+      "subtitulo": "Sin preguntar a nadie",
+      "titular": "Tú ves quién ya confirmó"
+    },
+    {
+      "cta": "Elige tu modelo",
+      "final": true,
+      "subtitulo": "WhatsApp 786 162 8600",
+      "titular": "Su invitación, tan especial como ella"
+    }
+  ],
+  "estado": "listo"
+}

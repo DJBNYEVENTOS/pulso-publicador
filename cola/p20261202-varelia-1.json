@@ -1,0 +1,48 @@
+{
+  "id": "p20261202-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "El segundo pago vence hoy. Tú ya escribiste dos veces.",
+  "texto": "El segundo pago vence hoy. Tú ya escribiste dos veces.\n\nY no quieres sonar a cobradora con una pareja que te confió su boda.\n\nCómo cobrar anticipos sin perseguir a nadie:\n1. Calendario de pagos firmado desde el contrato, con fechas claras.\n2. Recordatorio amable tres días antes, no el mismo día.\n3. Un solo lugar donde la pareja ve lo que pagó y lo que falta.\n\nEn Varelia, el portal de la pareja muestra sus pagos y el contrato se llena solo. Tú dejas de cobrar en el chat.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "instagram": "El segundo pago vence hoy. Tú ya escribiste dos veces.\n\nY no quieres sonar a cobradora con una pareja que te confió su boda.\n\nCómo cobrar anticipos sin perseguir a nadie:\n1. Calendario de pagos firmado desde el contrato, con fechas claras.\n2. Recordatorio amable tres días antes, no el mismo día.\n3. Un solo lugar donde la pareja ve lo que pagó y lo que falta.\n\nEn Varelia, el portal de la pareja muestra sus pagos y el contrato se llena solo. Tú dejas de cobrar en el chat.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "facebook": "El segundo pago vence hoy. Tú ya escribiste dos veces.\n\nTres claves para cobrar anticipos sin perseguir a nadie: calendario de pagos desde el contrato, recordatorio amable tres días antes y un solo lugar donde la pareja vea lo que pagó y lo que falta.\n\nEn Varelia, el portal de la pareja muestra sus pagos. Tú dejas de cobrar en el chat.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "tiktok": "Cómo cobrar anticipos sin perseguir a nadie (y sin sonar a cobradora). Guárdalo 💌",
+    "linkedin": "Cobrar anticipos es una de las tareas más incómodas para una wedding planner. Tres prácticas lo resuelven: calendario de pagos firmado en el contrato, recordatorios tres días antes del vencimiento y un portal donde la pareja consulta su saldo. Así se cuida la relación y el flujo de caja.",
+    "threads": "El segundo pago vence hoy y tú ya escribiste dos veces. ¿Cómo cobras sin sonar a cobradora? Lo que funciona: fechas desde el contrato, recordatorio tres días antes y un lugar donde la pareja vea su saldo.",
+    "youtube": "Cómo cobrar anticipos de boda sin perseguir a la pareja: guía para wedding planners."
+  },
+  "hashtags": "#Varelia #WeddingPlanner #WeddingPlannerMexico #OrganizadoraDeBodas #PlaneacionDeBodas",
+  "titular": "Cobra sin perseguir a nadie",
+  "subtitulo": "Tres pasos para que la pareja pague a tiempo.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia (#24221F, #B8955A, #F6F1E8; Playfair Display / Manrope). Fondo marfil, tipografía de revista, línea dorada fina; mockup del portal en laptop o celular en la última escena. Música libre de derechos: piano suave. ",
+  "escenas": [
+    {
+      "titular": "El segundo pago vence hoy",
+      "subtitulo": "Y ya escribiste dos veces"
+    },
+    {
+      "titular": "1. Fechas firmadas en el contrato",
+      "subtitulo": "Nada de «cuando puedan»"
+    },
+    {
+      "titular": "2. Recordatorio tres días antes",
+      "subtitulo": "Amable, nunca el mismo día"
+    },
+    {
+      "titular": "3. Un portal con su saldo",
+      "subtitulo": "Lo que pagaron y lo que falta"
+    },
+    {
+      "titular": "Deja de cobrar en el chat",
+      "subtitulo": "Guárdalo para tu próxima boda",
+      "final": true,
+      "cta": "Prueba 14 días gratis"
+    }
+  ],
+  "estado": "listo"
+}

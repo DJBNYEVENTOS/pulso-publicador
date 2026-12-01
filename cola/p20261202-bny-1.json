@@ -1,0 +1,48 @@
+{
+  "id": "p20261202-bny-1",
+  "marca": "bny",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Tu papá se pone de pie. Todos levantan la copa.",
+  "texto": "Tu papá se pone de pie. Todos levantan la copa.\n\nNadie se dio cuenta, pero la música bajó un segundo antes.\nEl micrófono ya estaba en su mano, sin ruido, sin pruebas.\nY cuando dijo tu nombre, la sala entera se quedó en silencio.\n\nUn brindis dura dos minutos. Es lo que tu familia va a repetir por años.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+  "textos": {
+    "instagram": "Tu papá se pone de pie. Todos levantan la copa.\n\nNadie se dio cuenta, pero la música bajó un segundo antes.\nEl micrófono ya estaba en su mano, sin ruido, sin pruebas.\nY cuando dijo tu nombre, la sala entera se quedó en silencio.\n\nUn brindis dura dos minutos. Es lo que tu familia va a repetir por años.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "facebook": "Tu papá se pone de pie. Todos levantan la copa.\n\nLa música bajó un segundo antes, el micrófono ya estaba en su mano y, cuando dijo tu nombre, la sala entera se quedó en silencio.\n\nUn brindis dura dos minutos. Es lo que tu familia va a repetir por años.\n\n¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "tiktok": "Tu papá se pone de pie y todos levantan la copa. Un brindis se cuida al segundo. Aparta tu fecha ✨",
+    "linkedin": "Un brindis dura dos minutos y es de lo que más se recuerda de una boda. Bajar la música en el segundo justo, tener el micrófono listo sin pruebas ni ruido y sostener el silencio es oficio de producción. Así cuidamos cada momento clave en BNY Eventos.",
+    "threads": "Tu papá se pone de pie. Todos levantan la copa. La música bajó un segundo antes y el micrófono ya estaba en su mano, sin ruido. Un brindis dura dos minutos y tu familia lo va a repetir por años. ¿Quién va a dar el brindis en tu boda?",
+    "youtube": "Brindis de boda: el silencio, el micrófono y el segundo exacto en que baja la música. Experiencia BNY."
+  },
+  "hashtags": "#BNYEventos #ExperienciaBNY #BodasMichoacan #DJdeBodas #CdHidalgo",
+  "titular": "Todos levantan la copa",
+  "subtitulo": "Tu brindis, sin un solo ruido.",
+  "cta": "Aparta tu fecha",
+  "plantilla": "cita",
+  "guion": "Identidad fija BNY (#0D0D0F, #A31E55, #F7F2EB; Tinos/Arimo; logo sin cambios). Fondo casi negro o marfil con mucho espacio vacío; titulares centrados, una línea fina en #A31E55 como único acento. Fundidos lentos, una frase por escena. Sin equipo, bocinas ni cabina en cuadro. Luz cálida de vela; silueta de copas alzadas desenfocada al fondo. Música libre de derechos: cuerdas suaves que bajan en la escena 2 y vuelven en la 4.",
+  "escenas": [
+    {
+      "titular": "Tu papá se pone de pie",
+      "subtitulo": "Y todos levantan la copa"
+    },
+    {
+      "titular": "La música baja un segundo antes",
+      "subtitulo": "Nadie lo nota. Todos lo sienten"
+    },
+    {
+      "titular": "El micrófono ya está en su mano",
+      "subtitulo": "Sin ruido, sin pruebas"
+    },
+    {
+      "titular": "Dice tu nombre. Silencio total.",
+      "subtitulo": "Y luego, el aplauso"
+    },
+    {
+      "titular": "Tu brindis, como lo soñaste",
+      "subtitulo": "Propuesta privada por WhatsApp",
+      "final": true,
+      "cta": "Aparta tu fecha"
+    }
+  ],
+  "estado": "listo"
+}

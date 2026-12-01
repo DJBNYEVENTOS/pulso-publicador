@@ -1,0 +1,48 @@
+{
+  "id": "p20261201-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-01",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "5 errores al cotizar por WhatsApp (el 3 te cuesta clientes).",
+  "texto": "5 errores al cotizar por WhatsApp (el 3 te cuesta clientes).\n\n1. Contestar «¿para cuántas personas?» y esperar horas la respuesta.\n2. Mandar el precio sin decir qué incluye.\n3. Contestar al día siguiente: el cliente ya contrató con quien respondió primero.\n4. Escribir la cotización a mano cada vez, con errores de suma.\n5. No volver a escribir al que dijo «lo checo y te aviso».\n\nCon un cotizador web, tu cliente elige, ve el total y te llega a WhatsApp listo para cerrar.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "5 errores al cotizar por WhatsApp (el 3 te cuesta clientes).\n\n1. Contestar «¿para cuántas personas?» y esperar horas la respuesta.\n2. Mandar el precio sin decir qué incluye.\n3. Contestar al día siguiente: el cliente ya contrató con quien respondió primero.\n4. Escribir la cotización a mano cada vez, con errores de suma.\n5. No volver a escribir al que dijo «lo checo y te aviso».\n\nCon un cotizador web, tu cliente elige, ve el total y te llega a WhatsApp listo para cerrar.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "5 errores al cotizar por WhatsApp (el 3 te cuesta clientes).\n\n1. Preguntar datos y esperar horas.\n2. Mandar el precio sin decir qué incluye.\n3. Contestar al día siguiente.\n4. Escribir la cotización a mano cada vez.\n5. No dar seguimiento al «lo checo y te aviso».\n\nCon un cotizador web, tu cliente elige, ve el total y te llega a WhatsApp listo para cerrar.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "tiktok": "5 errores al cotizar por WhatsApp. El 3 te está costando clientes. Guárdalo 👀 #Kotizo",
+    "linkedin": "Cinco errores frecuentes al cotizar por WhatsApp en negocios de servicios: pedir datos uno por uno, enviar precios sin desglose, responder tarde, armar cada cotización a mano y no dar seguimiento. Un cotizador web resuelve los cinco: el cliente elige, ve el total y la solicitud llega completa.",
+    "threads": "5 errores al cotizar por WhatsApp: esperar horas por los datos, mandar precio sin decir qué incluye, contestar al día siguiente, armar todo a mano y no dar seguimiento. ¿Cuál te pasa más? El 3 es el que más clientes cuesta.",
+    "youtube": "Cómo cotizar por WhatsApp sin perder clientes: 5 errores comunes y cómo evitarlos."
+  },
+  "hashtags": "#Kotizo #VentasPorWhatsApp #EmprendedoresMichoacan #NegociosMorelia #CotizadorWeb",
+  "titular": "5 errores al cotizar por WhatsApp",
+  "subtitulo": "El 3 te está costando clientes.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena; mockup de celular con chat de WhatsApp y luego el cotizador. Música libre de derechos con pulso ligero. Lista numerada que aparece por escena; el número 3 en magenta.",
+  "escenas": [
+    {
+      "titular": "5 errores al cotizar por WhatsApp",
+      "subtitulo": "El 3 te cuesta clientes"
+    },
+    {
+      "titular": "1. Pedir datos y esperar horas",
+      "subtitulo": "2. Precio sin decir qué incluye"
+    },
+    {
+      "titular": "3. Contestar al día siguiente",
+      "subtitulo": "Ya contrató con quien respondió primero"
+    },
+    {
+      "titular": "4. Todo a mano. 5. Sin seguimiento",
+      "subtitulo": "Y se te van los «lo checo y te aviso»"
+    },
+    {
+      "titular": "Tu cliente cotiza solo",
+      "subtitulo": "Guárdalo para tu próximo cliente",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}
