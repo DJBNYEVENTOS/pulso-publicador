@@ -2,7 +2,7 @@
   "id": "iv-reel-halloween",
   "marca": "invitaciones",
   "formato": "Reel",
-  "actualizado": "2026-11-30T23:01:31.518Z",
+  "actualizado": "2026-12-01T05:01:57.228Z",
   "duracion": 15.8,
   "instagram": {
     "views": 51,
@@ -12,12 +12,12 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2561,
-    "ig_reels_video_view_total_time": 105008
+    "ig_reels_avg_watch_time": 2526,
+    "ig_reels_video_view_total_time": 106104
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 16.2,
+    "vistoPromedioInstagram": 16,
     "interaccionInstagram": 4.88,
     "vistas": 51
   }
