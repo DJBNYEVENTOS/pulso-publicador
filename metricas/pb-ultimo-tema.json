@@ -2,7 +2,7 @@
   "id": "pb-ultimo-tema",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-11-30T23:32:11.037Z",
+  "actualizado": "2026-12-01T05:32:42.225Z",
   "duracion": 53.133333,
   "instagram": {
     "views": 169,
@@ -12,12 +12,12 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6805,
-    "ig_reels_video_view_total_time": 843824
+    "ig_reels_avg_watch_time": 6736,
+    "ig_reels_video_view_total_time": 848823
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 12.8,
+    "vistoPromedioInstagram": 12.7,
     "interaccionInstagram": 4.2,
     "vistas": 169
   }

@@ -2,7 +2,7 @@
   "id": "pb-primer-baile",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-11-30T23:32:06.774Z",
+  "actualizado": "2026-12-01T05:32:35.544Z",
   "duracion": 33.2,
   "instagram": {
     "views": 1352,
@@ -12,12 +12,12 @@
     "shares": 2,
     "saved": 2,
     "total_interactions": 26,
-    "ig_reels_avg_watch_time": 9009,
-    "ig_reels_video_view_total_time": 11009644
+    "ig_reels_avg_watch_time": 9016,
+    "ig_reels_video_view_total_time": 11027750
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 27.1,
+    "vistoPromedioInstagram": 27.2,
     "interaccionInstagram": 2.12,
     "vistas": 1352
   }
