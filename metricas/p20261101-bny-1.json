@@ -2,7 +2,7 @@
   "id": "p20261101-bny-1",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-11-30T23:17:12.980Z",
+  "actualizado": "2026-12-01T05:17:38.632Z",
   "duracion": 16.9,
   "instagram": {
     "views": 177,
@@ -12,12 +12,12 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2623,
-    "ig_reels_video_view_total_time": 398835
+    "ig_reels_avg_watch_time": 2611,
+    "ig_reels_video_view_total_time": 399533
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 15.5,
+    "vistoPromedioInstagram": 15.4,
     "interaccionInstagram": 0,
     "vistas": 177
   }
