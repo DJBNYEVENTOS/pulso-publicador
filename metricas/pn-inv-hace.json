@@ -2,11 +2,11 @@
   "id": "pn-inv-hace",
   "marca": "invitaciones",
   "formato": "Carrusel",
-  "actualizado": "2026-12-01T05:32:54.048Z",
+  "actualizado": "2026-12-01T11:34:22.711Z",
   "duracion": null,
   "instagram": {
-    "views": 54,
-    "reach": 15,
+    "views": 55,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -16,6 +16,6 @@
   "facebook": {},
   "derivados": {
     "interaccionInstagram": 0,
-    "vistas": 54
+    "vistas": 55
   }
 }
