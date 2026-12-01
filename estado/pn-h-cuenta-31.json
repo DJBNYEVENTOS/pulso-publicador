@@ -1,0 +1,24 @@
+{
+  "id": "pn-h-cuenta-31",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1828767758328744",
+      "url": "https://www.facebook.com/145245832842598",
+      "en": "2026-12-01T01:01:44.466Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18107790074639751",
+      "url": "https://www.instagram.com/stories/dj.bny.eventos/4042192401473958508",
+      "en": "2026-12-01T01:01:54.513Z"
+    },
+    "tiktok": {
+      "ok": false,
+      "error": "No hay video para esta pieza",
+      "intentos": 1,
+      "en": "2026-12-01T01:01:54.513Z"
+    }
+  }
+}
