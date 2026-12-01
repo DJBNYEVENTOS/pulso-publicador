@@ -2,16 +2,17 @@
   "id": "pn-h-cuenta-31",
   "marca": "bny",
   "formato": "Historia",
-  "actualizado": "2026-12-01T01:02:12.386Z",
+  "actualizado": "2026-12-01T07:17:48.915Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
-    "shares": 0,
-    "total_interactions": 0
+    "views": 103,
+    "reach": 80,
+    "shares": 1,
+    "total_interactions": 1
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 1.25,
+    "vistas": 103
   }
 }
