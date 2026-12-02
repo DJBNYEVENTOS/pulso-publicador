@@ -2,23 +2,23 @@
   "id": "p20261201-kotizo-1",
   "marca": "kotizo",
   "formato": "Reel",
-  "actualizado": "2026-12-02T09:16:16.935Z",
+  "actualizado": "2026-12-02T15:16:28.393Z",
   "duracion": 14.4,
   "instagram": {
-    "views": 3,
-    "reach": 1,
+    "views": 4,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4588,
-    "ig_reels_video_view_total_time": 4588
+    "ig_reels_avg_watch_time": 2551,
+    "ig_reels_video_view_total_time": 5102
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 31.9,
+    "vistoPromedioInstagram": 17.7,
     "interaccionInstagram": 0,
-    "vistas": 3
+    "vistas": 4
   }
 }
