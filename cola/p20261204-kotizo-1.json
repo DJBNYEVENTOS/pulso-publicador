@@ -1,0 +1,48 @@
+{
+  "id": "p20261204-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-04",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Viernes, 10 pm. «¿Cuánto por persona para 200, con meseros?»",
+  "texto": "Viernes, 10 pm. «¿Cuánto por persona para 200, con meseros?»\n\nTú estás terminando un servicio. Contestas mañana a las 9.\nPara entonces ya le escribió a otros tres banquetes.\n\nAsí lo resuelve un cotizador para banquetes:\n1. Tu cliente elige menú, número de invitados y meseros.\n2. Ve el total al instante.\n3. Te llega a WhatsApp con todos los datos, listo para cerrar.\n\nTú terminas tu servicio. Tu cotizador ya atendió.\n\nMándaselo a alguien que tenga banquetes.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Viernes, 10 pm. «¿Cuánto por persona para 200, con meseros?»\n\nTú estás terminando un servicio y contestas mañana. Para entonces ya le escribió a otros tres banquetes.\n\nCon un cotizador para banquetes, tu cliente elige menú, invitados y meseros, ve el total al instante y te llega a WhatsApp listo para cerrar.\n\nMándaselo a alguien que tenga banquetes.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Viernes, 10 pm. «¿Cuánto por persona para 200, con meseros?»\n\nTú estás terminando un servicio. Contestas mañana a las 9.\nPara entonces ya le escribió a otros tres banquetes.\n\nAsí lo resuelve un cotizador para banquetes:\n1. Tu cliente elige menú, número de invitados y meseros.\n2. Ve el total al instante.\n3. Te llega a WhatsApp con todos los datos, listo para cerrar.\n\nTú terminas tu servicio. Tu cotizador ya atendió.\n\nMándaselo a alguien que tenga banquetes.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "En banquetes, la cotización llega justo cuando el equipo está en servicio. Responder al día siguiente significa competir contra tres proveedores más. Un cotizador web permite que el cliente elija menú, invitados y meseros, vea el total y envíe la solicitud completa por WhatsApp.",
+    "threads": "Viernes, 10 pm: «¿Cuánto por persona para 200, con meseros?» Tú estás en pleno servicio y contestas mañana. Para entonces ya le escribió a otros tres. ¿Cuántas cotizaciones así se te van en diciembre?",
+    "tiktok": "Viernes 10 pm: «¿cuánto por persona para 200?» Y tú en pleno servicio. Así lo resuelve un cotizador 👇",
+    "youtube": "Cotizador para banquetes: tu cliente elige menú y meseros y ve el total al instante."
+  },
+  "hashtags": "#Kotizo #Banquetes #NegociosMorelia #EmprendedoresMichoacan #CotizadorWeb",
+  "titular": "«¿Cuánto por persona para 200?»",
+  "subtitulo": "Y tú en pleno servicio.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena; mockup de celular con chat de WhatsApp y luego el cotizador. Música libre de derechos con pulso ligero. Escena 1: notificación de WhatsApp sobre fondo oscuro; escena 4: demo del cotizador de banquetes.",
+  "escenas": [
+    {
+      "subtitulo": "«¿Cuánto por persona para 200?»",
+      "titular": "Viernes, 10 pm"
+    },
+    {
+      "subtitulo": "Contestas mañana a las 9",
+      "titular": "Tú estás en pleno servicio"
+    },
+    {
+      "subtitulo": "Gana quien contesta primero",
+      "titular": "Ya le escribió a otros tres"
+    },
+    {
+      "subtitulo": "Ve el total al instante",
+      "titular": "Elige menú, invitados y meseros"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "kotizo-app.netlify.app",
+      "titular": "Tu cotizador ya atendió"
+    }
+  ],
+  "estado": "listo"
+}

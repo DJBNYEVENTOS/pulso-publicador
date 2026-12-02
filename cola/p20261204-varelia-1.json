@@ -1,0 +1,48 @@
+{
+  "id": "p20261204-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-04",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Diciembre es temporada de pedidas. En enero te van a escribir todas.",
+  "texto": "Diciembre es temporada de pedidas. En enero te van a escribir todas.\n\n¿Tu estudio está listo para responder a tiempo, sin perder a ninguna pareja?\n\nPrepara estas 4 cosas antes del 1 de enero:\n1. Tu propuesta con paquetes, lista para enviar el mismo día.\n2. Tu contrato base, sin copiar y pegar nombres.\n3. Las 7 preguntas de tu primera cita.\n4. Tu calendario 2027 con las fechas que ya están tomadas.\n\nVarelia tiene las cuatro en un solo lugar: cotiza, cierra y cobra con tu marca.\n\nMándaselo a otra planner que lo necesite.\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "Diciembre es temporada de pedidas. En enero te van a escribir todas.\n\nPrepara antes del 1 de enero: tu propuesta con paquetes, tu contrato base, las preguntas de tu primera cita y tu calendario 2027.\n\nVarelia tiene las cuatro en un solo lugar: cotiza, cierra y cobra con tu marca.\n\nMándaselo a otra planner que lo necesite.\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "Diciembre es temporada de pedidas. En enero te van a escribir todas.\n\n¿Tu estudio está listo para responder a tiempo, sin perder a ninguna pareja?\n\nPrepara estas 4 cosas antes del 1 de enero:\n1. Tu propuesta con paquetes, lista para enviar el mismo día.\n2. Tu contrato base, sin copiar y pegar nombres.\n3. Las 7 preguntas de tu primera cita.\n4. Tu calendario 2027 con las fechas que ya están tomadas.\n\nVarelia tiene las cuatro en un solo lugar: cotiza, cierra y cobra con tu marca.\n\nMándaselo a otra planner que lo necesite.\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Diciembre concentra las pedidas de mano y enero, las primeras consultas de boda. Los estudios que responden el mismo día con propuesta, contrato y calendario listos convierten más. Cuatro cosas para preparar antes del 1 de enero.",
+    "threads": "Diciembre es temporada de pedidas y en enero te van a escribir todas. ¿Tu propuesta, tu contrato y tu calendario 2027 ya están listos o los vas a armar al vuelo?",
+    "tiktok": "Diciembre: temporada de pedidas. Enero: todas te escriben. 4 cosas que tu estudio necesita listas 💍",
+    "youtube": "Wedding planner: 4 cosas que preparar antes de enero, la temporada de consultas de boda."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMorelia #WeddingPlannerGuadalajara #OrganizadoraDeBodas #EstudioDeBodas",
+  "titular": "En enero te escribirán todas",
+  "subtitulo": "4 cosas que tu estudio necesita antes.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia (#24221F, #B8955A, #F6F1E8; Playfair Display / Manrope). Fondo marfil, tipografía de revista, línea dorada fina; mockup del portal en laptop o celular en la última escena. Música libre de derechos: piano suave. Escena 1: anillo de compromiso ilustrado en línea dorada sobre marfil.",
+  "escenas": [
+    {
+      "subtitulo": "En enero te escriben todas",
+      "titular": "Diciembre: temporada de pedidas"
+    },
+    {
+      "subtitulo": "Con tus paquetes",
+      "titular": "1. Propuesta lista el mismo día"
+    },
+    {
+      "subtitulo": "3. Las 7 preguntas de tu primera cita",
+      "titular": "2. Contrato base, sin copiar y pegar"
+    },
+    {
+      "subtitulo": "Sin fechas encimadas",
+      "titular": "4. Tu calendario 2027 al día"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Mándaselo a otra planner",
+      "titular": "Todo en un solo lugar"
+    }
+  ],
+  "estado": "listo"
+}
