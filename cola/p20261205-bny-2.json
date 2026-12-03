@@ -1,0 +1,48 @@
+{
+  "id": "p20261205-bny-2",
+  "marca": "bny",
+  "fecha": "2026-12-05",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Levantas la mirada y el aire se llena de alas.",
+  "texto": "Levantas la mirada y el aire se llena de alas.\n\nNo cae de golpe. Cae despacio, sobre ustedes dos, justo cuando la canción llega a su parte favorita.\nLa luz se vuelve dorada. Tu mamá saca el celular. Tú ya no ves a nadie más.\n\nEso es el Butterfly Moment: diez segundos que se planean durante semanas.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+  "textos": {
+    "facebook": "Levantas la mirada y el aire se llena de alas.\n\nCae despacio, sobre ustedes dos, justo cuando la canción llega a su parte favorita. La luz se vuelve dorada y tú ya no ves a nadie más.\n\nEso es el Butterfly Moment: diez segundos que se planean durante semanas.\n\n¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "instagram": "Levantas la mirada y el aire se llena de alas.\n\nNo cae de golpe. Cae despacio, sobre ustedes dos, justo cuando la canción llega a su parte favorita.\nLa luz se vuelve dorada. Tu mamá saca el celular. Tú ya no ves a nadie más.\n\nEso es el Butterfly Moment: diez segundos que se planean durante semanas.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "linkedin": "Un momento de diez segundos en una boda puede tomar semanas de planeación: elegir el compás exacto de la canción, coordinar la luz y el efecto, y que todo ocurra sobre la pareja. Así diseñamos el Butterfly Moment en BNY Eventos.",
+    "threads": "Levantas la mirada y el aire se llena de alas. Cae despacio, sobre ustedes dos, justo en la parte favorita de su canción. Diez segundos que se planean durante semanas. ¿En qué canción te gustaría vivirlo?",
+    "tiktok": "Levantas la mirada y el aire se llena de alas. El Butterfly Moment de tu boda, al segundo exacto ✨",
+    "youtube": "Butterfly Moment en boda: lluvia de mariposas en el primer baile, al segundo exacto. Experiencia BNY."
+  },
+  "hashtags": "#BNYEventos #ExperienciaBNY #BodasMichoacan #DJdeBodas #CdHidalgo",
+  "titular": "El aire se llena de alas",
+  "subtitulo": "Diez segundos que se planean durante semanas.",
+  "cta": "Aparta tu fecha",
+  "plantilla": "impacto",
+  "guion": "Identidad fija BNY (#0D0D0F, #A31E55, #F7F2EB; Tinos/Arimo; logo sin cambios). Fondo casi negro o marfil con mucho espacio vacío; titulares centrados, una línea fina en #A31E55 como único acento. Fundidos lentos, una frase por escena. Sin equipo, bocinas ni cabina en cuadro. Fondo oscuro con destellos cálidos que caen lentos como alas; mucho vacío. Música libre de derechos: piano que crece hacia la escena 3.",
+  "escenas": [
+    {
+      "subtitulo": "Y el aire se llena de alas",
+      "titular": "Levantas la mirada"
+    },
+    {
+      "subtitulo": "Nunca de golpe",
+      "titular": "Cae despacio, sobre ustedes dos"
+    },
+    {
+      "subtitulo": "De su canción",
+      "titular": "Justo en su parte favorita"
+    },
+    {
+      "subtitulo": "Y ya no ves a nadie más",
+      "titular": "La luz se vuelve dorada"
+    },
+    {
+      "cta": "Aparta tu fecha",
+      "final": true,
+      "subtitulo": "Propuesta privada por WhatsApp",
+      "titular": "Tu Butterfly Moment te espera"
+    }
+  ],
+  "estado": "listo"
+}

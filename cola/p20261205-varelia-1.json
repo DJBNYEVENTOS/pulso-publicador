@@ -1,0 +1,48 @@
+{
+  "id": "p20261205-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-05",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Lo que llevas en tu kit del día D (y lo que siempre se olvida).",
+  "texto": "Lo que llevas en tu kit del día D (y lo que siempre se olvida).\n\nLo de siempre: costurero, alfileres, cinta doble cara, toallitas, cargador.\n\nLo que se olvida:\n· El cronograma impreso para el banquete y el DJ.\n· Los teléfonos de cada proveedor, sin buscar en 40 chats.\n· El orden de entrada del cortejo.\n· La lista de pagos pendientes del día.\n\nCon Varelia, todo eso vive en el link del día de la boda: cada proveedor ve su parte desde su celular.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "Lo que llevas en tu kit del día D (y lo que siempre se olvida).\n\nCosturero, alfileres y cinta doble cara, sí. Pero también: cronograma para el banquete y el DJ, teléfonos de cada proveedor, orden de entrada del cortejo y pagos pendientes del día.\n\nCon Varelia, todo vive en el link del día de la boda.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "Lo que llevas en tu kit del día D (y lo que siempre se olvida).\n\nLo de siempre: costurero, alfileres, cinta doble cara, toallitas, cargador.\n\nLo que se olvida:\n· El cronograma impreso para el banquete y el DJ.\n· Los teléfonos de cada proveedor, sin buscar en 40 chats.\n· El orden de entrada del cortejo.\n· La lista de pagos pendientes del día.\n\nCon Varelia, todo eso vive en el link del día de la boda: cada proveedor ve su parte desde su celular.\n\nGuárdalo para tu próxima boda.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "El kit de emergencia de una wedding planner suele cubrir lo físico, pero falla en la información: cronograma, contactos de proveedores, orden del cortejo y pagos del día. Centralizarlos en un link compartido con proveedores evita la mayoría de los imprevistos.",
+    "threads": "Kit del día D: costurero, alfileres, cinta doble cara… ¿y el cronograma para el DJ, los teléfonos de cada proveedor y el orden del cortejo? Eso es lo que siempre se olvida. ¿Qué más llevas tú?",
+    "tiktok": "Kit del día D: lo que llevas y lo que siempre se olvida. Guárdalo para tu próxima boda ✨",
+    "youtube": "Kit de wedding planner para el día de la boda: checklist de lo que siempre se olvida."
+  },
+  "hashtags": "#Varelia #WeddingPlanner #WeddingPlannerMexico #OrganizadoraDeBodas #PlaneacionDeBodas",
+  "titular": "Tu kit del día D",
+  "subtitulo": "Y lo que siempre se olvida.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia (#24221F, #B8955A, #F6F1E8; Playfair Display / Manrope). Fondo marfil, tipografía de revista, línea dorada fina; mockup del portal en laptop o celular en la última escena. Música libre de derechos: piano suave. Escena 2: objetos del kit ilustrados en línea dorada; escena 5: link del día en el celular.",
+  "escenas": [
+    {
+      "subtitulo": "Y lo que siempre se olvida",
+      "titular": "Tu kit del día D"
+    },
+    {
+      "subtitulo": "Eso nunca falta",
+      "titular": "Costurero, alfileres, cinta"
+    },
+    {
+      "subtitulo": "Teléfonos de cada proveedor",
+      "titular": "Cronograma para banquete y DJ"
+    },
+    {
+      "subtitulo": "Lo que se busca a última hora",
+      "titular": "Orden del cortejo y pagos del día"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Guárdalo para tu próxima boda",
+      "titular": "Todo en el link del día"
+    }
+  ],
+  "estado": "listo"
+}

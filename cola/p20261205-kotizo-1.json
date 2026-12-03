@@ -1,0 +1,48 @@
+{
+  "id": "p20261205-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-05",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "Sábado, 9 pm. Estás fotografiando una boda y te piden precio de otra.",
+  "texto": "Sábado, 9 pm. Estás fotografiando una boda y te piden precio de otra.\n\nNo puedes soltar la cámara. Ella no puede esperar hasta el lunes.\n\nCon un cotizador web:\n1. Elige paquete, horas y si quiere video.\n2. Ve el total en ese momento.\n3. Te llega a WhatsApp con su fecha, listo para apartar.\n\nTú sigues con la boda de hoy. La de mañana ya está en camino.\n\nMándaselo a un fotógrafo que conozcas.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Sábado, 9 pm. Estás fotografiando una boda y te piden precio de otra.\n\nNo puedes soltar la cámara y ella no puede esperar hasta el lunes. Con un cotizador web elige paquete, horas y video, ve el total y te llega a WhatsApp con su fecha.\n\nTú sigues con la boda de hoy. La de mañana ya está en camino.\n\nMándaselo a un fotógrafo que conozcas.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Sábado, 9 pm. Estás fotografiando una boda y te piden precio de otra.\n\nNo puedes soltar la cámara. Ella no puede esperar hasta el lunes.\n\nCon un cotizador web:\n1. Elige paquete, horas y si quiere video.\n2. Ve el total en ese momento.\n3. Te llega a WhatsApp con su fecha, listo para apartar.\n\nTú sigues con la boda de hoy. La de mañana ya está en camino.\n\nMándaselo a un fotógrafo que conozcas.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "Los fotógrafos de bodas reciben solicitudes justo cuando están trabajando. Un cotizador web permite que la pareja elija paquete, horas y video, vea el total y envíe su fecha por WhatsApp, sin interrumpir el servicio en curso.",
+    "threads": "Sábado, 9 pm. Estás fotografiando una boda y te piden precio de otra. No puedes soltar la cámara y ella no va a esperar al lunes. ¿Qué haces tú en ese momento?",
+    "tiktok": "Sábado 9 pm: fotografías una boda y te piden precio de otra. Tu cotizador contesta por ti 📸",
+    "youtube": "Cotizador para fotógrafos de bodas: la pareja ve el precio mientras tú trabajas."
+  },
+  "hashtags": "#Kotizo #FotografosDeBodas #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "Te piden precio en plena boda",
+  "subtitulo": "No puedes soltar la cámara.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena; mockup de celular con chat de WhatsApp y luego el cotizador. Música libre de derechos con pulso ligero. Escena 1: celular vibrando sobre un estuche de cámara, luz de salón al fondo (ilustrado, sin fotos reales).",
+  "escenas": [
+    {
+      "subtitulo": "Y te piden precio de otra",
+      "titular": "Sábado, 9 pm. Estás en una boda"
+    },
+    {
+      "subtitulo": "Ella no va a esperar al lunes",
+      "titular": "No puedes soltar la cámara"
+    },
+    {
+      "subtitulo": "Ve el total en ese momento",
+      "titular": "Elige paquete, horas y video"
+    },
+    {
+      "subtitulo": "Lista para apartar",
+      "titular": "Te llega con su fecha"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Mándaselo a un fotógrafo",
+      "titular": "Tú sigues fotografiando"
+    }
+  ],
+  "estado": "listo"
+}
