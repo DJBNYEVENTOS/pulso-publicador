@@ -2,11 +2,11 @@
   "id": "pn-inv-2027",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2026-12-04T17:02:35.173Z",
+  "actualizado": "2026-12-04T23:16:35.981Z",
   "duracion": null,
   "instagram": {
-    "views": 105,
-    "reach": 77,
+    "views": 106,
+    "reach": 78,
     "likes": 2,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 7.79,
-    "vistas": 105
+    "interaccionInstagram": 7.69,
+    "vistas": 106
   }
 }
