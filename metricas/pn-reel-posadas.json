@@ -2,23 +2,23 @@
   "id": "pn-reel-posadas",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-03T20:21:26.547Z",
+  "actualizado": "2026-12-04T02:46:52.920Z",
   "duracion": 17.2,
   "instagram": {
-    "views": 69,
-    "reach": 44,
+    "views": 70,
+    "reach": 45,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4729,
-    "ig_reels_video_view_total_time": 227033
+    "ig_reels_avg_watch_time": 4691,
+    "ig_reels_video_view_total_time": 229877
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 27.5,
-    "interaccionInstagram": 2.27,
-    "vistas": 69
+    "vistoPromedioInstagram": 27.3,
+    "interaccionInstagram": 2.22,
+    "vistas": 70
   }
 }

@@ -2,11 +2,11 @@
   "id": "pn-inv-diciembre",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2026-12-03T20:21:25.080Z",
+  "actualizado": "2026-12-04T02:46:51.711Z",
   "duracion": null,
   "instagram": {
-    "views": 98,
-    "reach": 64,
+    "views": 99,
+    "reach": 65,
     "likes": 0,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 3.13,
-    "vistas": 98
+    "interaccionInstagram": 3.08,
+    "vistas": 99
   }
 }
