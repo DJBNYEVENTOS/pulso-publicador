@@ -2,7 +2,7 @@
   "id": "p20261203-invitaciones-2",
   "marca": "invitaciones",
   "formato": "Historia",
-  "actualizado": "2026-12-04T13:18:18.547Z",
+  "actualizado": "2026-12-04T19:18:41.032Z",
   "duracion": null,
   "instagram": {
     "views": 58,
@@ -14,5 +14,6 @@
   "derivados": {
     "interaccionInstagram": 0,
     "vistas": 58
-  }
+  },
+  "vacio": true
 }
