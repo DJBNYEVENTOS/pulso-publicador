@@ -2,23 +2,23 @@
   "id": "p20261127-invitaciones-1",
   "marca": "invitaciones",
   "formato": "Reel",
-  "actualizado": "2026-12-03T23:16:29.510Z",
+  "actualizado": "2026-12-04T05:16:45.413Z",
   "duracion": 14.4,
   "instagram": {
-    "views": 36,
-    "reach": 19,
+    "views": 37,
+    "reach": 20,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2510,
-    "ig_reels_video_view_total_time": 50211
+    "ig_reels_avg_watch_time": 2448,
+    "ig_reels_video_view_total_time": 51425
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 17.4,
+    "vistoPromedioInstagram": 17,
     "interaccionInstagram": 0,
-    "vistas": 36
+    "vistas": 37
   }
 }
