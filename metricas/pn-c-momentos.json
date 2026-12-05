@@ -2,20 +2,20 @@
   "id": "pn-c-momentos",
   "marca": "bny",
   "formato": "Carrusel",
-  "actualizado": "2026-12-04T19:19:01.458Z",
+  "actualizado": "2026-12-05T01:19:44.149Z",
   "duracion": null,
   "instagram": {
-    "views": 117,
-    "reach": 44,
-    "likes": 1,
+    "views": 121,
+    "reach": 45,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 3
+    "total_interactions": 4
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 6.82,
-    "vistas": 117
+    "interaccionInstagram": 8.89,
+    "vistas": 121
   }
 }
