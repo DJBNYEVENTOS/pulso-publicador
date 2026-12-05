@@ -2,11 +2,11 @@
   "id": "p20261204-varelia-1",
   "marca": "varelia",
   "formato": "Reel",
-  "actualizado": "2026-12-05T01:02:26.970Z",
+  "actualizado": "2026-12-05T07:16:31.699Z",
   "duracion": 14.4,
   "instagram": {
     "views": 0,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -17,6 +17,7 @@
   },
   "facebook": {},
   "derivados": {
+    "interaccionInstagram": 0,
     "vistas": 0
   }
 }
