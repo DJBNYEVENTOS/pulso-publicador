@@ -1,0 +1,25 @@
+{
+  "id": "p20261205-bny-1",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "2652008791960440",
+      "url": "https://www.facebook.com/145245832842598",
+      "en": "2026-12-05T19:01:31.789Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18094964924241150",
+      "url": "https://www.instagram.com/stories/dj.bny.eventos/4045634973730085457",
+      "en": "2026-12-05T19:01:45.130Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7715897115557267508",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-05T19:01:47.604Z"
+    }
+  }
+}
