@@ -2,7 +2,7 @@
   "id": "p20261205-bny-1",
   "marca": "bny",
   "formato": "Historia",
-  "actualizado": "2026-12-06T13:31:27.253Z",
+  "actualizado": "2026-12-06T19:31:31.479Z",
   "duracion": 8,
   "instagram": {
     "views": 112,
@@ -14,5 +14,6 @@
   "derivados": {
     "interaccionInstagram": 0,
     "vistas": 112
-  }
+  },
+  "vacio": true
 }
