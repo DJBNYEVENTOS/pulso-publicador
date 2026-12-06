@@ -1,0 +1,25 @@
+{
+  "id": "p20261205-bny-2",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1920583685458159",
+      "url": "https://www.facebook.com/145245832842598/videos/1920583685458159",
+      "en": "2026-12-06T01:01:24.250Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18085710917344784",
+      "url": "https://www.instagram.com/reel/DgloFJmR3-6/",
+      "en": "2026-12-06T01:01:47.912Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7715989872347056180",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-06T01:01:52.458Z"
+    }
+  }
+}
