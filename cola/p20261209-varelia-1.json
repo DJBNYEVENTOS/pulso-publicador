@@ -1,0 +1,52 @@
+{
+  "id": "p20261209-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Dices tu precio y bajas la mirada. La pareja lo nota.",
+  "texto": "Dices tu precio y bajas la mirada. La pareja lo nota.\n\nPara presentar tu propuesta como un estudio de alto nivel:\n1. Primero, su boda: repite lo que te contaron que sueñan.\n2. Después, todo lo que incluye: horas, proveedores, día D y cierre.\n3. El precio, una sola vez. Sin «es que» y sin descuento de reflejo.\n\nY que la propuesta se vea como tu marca, en un solo link, no en un PDF pegado.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+  "textos": {
+    "instagram": "Dices tu precio y bajas la mirada. La pareja lo nota.\n\nPara presentar tu propuesta como un estudio de alto nivel:\n1. Primero, su boda: repite lo que te contaron que sueñan.\n2. Después, todo lo que incluye: horas, proveedores, día D y cierre.\n3. El precio, una sola vez. Sin «es que» y sin descuento de reflejo.\n\nY que la propuesta se vea como tu marca, en un solo link, no en un PDF pegado.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+    "facebook": "Dices tu precio y bajas la mirada. La pareja lo nota.\n\nTres pasos para presentarlo como un estudio de alto nivel: primero su boda (lo que sueñan), después todo lo que incluye tu trabajo y al final el precio, una sola vez, sin «es que».\n\nY que tu propuesta se vea como tu marca, en un solo link.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+    "tiktok": "Cómo decir tu precio de wedding planner sin pedir perdón: 3 pasos. Guárdalo.",
+    "linkedin": "Para un servicio premium, el orden de la propuesta importa: primero el objetivo del cliente, luego el alcance y al final el precio, presentado una sola vez. La seguridad al comunicar el valor es parte del servicio.",
+    "threads": "Dices tu precio y bajas la mirada. La pareja lo nota. Tres pasos: primero su boda, luego lo que incluye y al final el precio, una vez y sin «es que». ¿A ti qué te cuesta más al presentar tu propuesta?",
+    "youtube": "Wedding planner: cómo presentar tu precio a una pareja sin pedir perdón (3 pasos)."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #OrganizadoraDeBodas #WeddingPlanner",
+  "titular": "Di tu precio sin pedir perdón",
+  "subtitulo": "Tres pasos para presentar tu propuesta como estudio.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia (#24221F, #B8955A, #F6F1E8; Playfair Display / Manrope). Fondo marfil, tipografía de revista, línea dorada fina. Una idea por escena, fundidos suaves. Numerales grandes en Playfair dorado para cada paso; escena 5: mockup de la propuesta con marca de un estudio ficticio en el portal (celular). Música libre de derechos: piano suave.",
+  "escenas": [
+    {
+      "titular": "Dices tu precio y bajas la mirada",
+      "subtitulo": "La pareja lo nota"
+    },
+    {
+      "titular": "1. Primero, su boda",
+      "subtitulo": "Repite lo que te contaron que sueñan"
+    },
+    {
+      "titular": "2. Después, todo lo que incluye",
+      "subtitulo": "Horas, proveedores, día D y cierre"
+    },
+    {
+      "titular": "3. El precio, una vez",
+      "subtitulo": "Sin «es que» y sin descuento"
+    },
+    {
+      "titular": "Una propuesta que se ve de estudio",
+      "subtitulo": "Con tu marca, en un solo link"
+    },
+    {
+      "titular": "Di tu precio sin pedir perdón",
+      "subtitulo": "Guárdalo para tu próxima cita",
+      "final": true,
+      "cta": "Prueba 14 días gratis"
+    }
+  ],
+  "estado": "listo"
+}

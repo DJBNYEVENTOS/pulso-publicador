@@ -1,0 +1,48 @@
+{
+  "id": "p20261208-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-08",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "«¿Y si mi cliente no sabe usar eso?» Si sabe abrir un link de WhatsApp, ya sabe.",
+  "texto": "«¿Y si mi cliente no sabe usar eso?»\n\nEs la pregunta que más nos hacen. La respuesta es simple:\n1️⃣ Tu cliente abre un link en WhatsApp, como abrir una foto.\n2️⃣ Elige lo que necesita y toca «cotizar». Sin descargar apps.\n3️⃣ La cotización completa te llega a tu WhatsApp.\n\nSi sabe abrir un link, ya sabe cotizar.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "«¿Y si mi cliente no sabe usar eso?»\n\nEs la pregunta que más nos hacen. La respuesta es simple:\n1️⃣ Tu cliente abre un link en WhatsApp, como abrir una foto.\n2️⃣ Elige lo que necesita y toca «cotizar». Sin descargar apps.\n3️⃣ La cotización completa te llega a tu WhatsApp.\n\nSi sabe abrir un link, ya sabe cotizar.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "«¿Y si mi cliente no sabe usar eso?»\n\nEs la pregunta que más nos hacen. Tu cliente abre un link en WhatsApp, elige lo que necesita y toca «cotizar», sin descargar apps. La cotización completa te llega a tu WhatsApp.\n\nSi sabe abrir un link, ya sabe cotizar. Guárdalo para tu próximo cliente.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "tiktok": "«¿Y si mi cliente no sabe usarlo?» Si abre un link de WhatsApp, ya sabe cotizar. Sin apps.",
+    "linkedin": "La principal objeción a digitalizar cotizaciones es que el cliente no sepa usarlo. La solución es no pedirle nada nuevo: un link que se abre desde WhatsApp y una cotización que regresa al mismo chat del negocio.",
+    "threads": "«¿Y si mi cliente no sabe usar eso?» Si sabe abrir un link en WhatsApp, ya sabe cotizar: elige, toca y la cotización te llega. ¿Cuál es tu duda con los cotizadores?",
+    "youtube": "Cotizador web por WhatsApp: ¿tu cliente sabrá usarlo? Así de fácil funciona."
+  },
+  "hashtags": "#Kotizo #CotizadorWeb #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "¿Y si no sabe usarlo?",
+  "subtitulo": "Si abre un link de WhatsApp, ya sabe cotizar.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena. Escena 2: celular con un chat de WhatsApp y un link que se abre; escena 3: dedo tocando opciones del cotizador de renta de mobiliario; escena 4: mensaje de cotización llegando. Música libre de derechos, pulso ligero.",
+  "escenas": [
+    {
+      "titular": "«¿Y si mi cliente no sabe usarlo?»",
+      "subtitulo": "La duda de todo dueño"
+    },
+    {
+      "titular": "Abre un link en WhatsApp",
+      "subtitulo": "Como abrir una foto"
+    },
+    {
+      "titular": "Elige, toca y listo",
+      "subtitulo": "Sin descargar ninguna app"
+    },
+    {
+      "titular": "La cotización te llega a ti",
+      "subtitulo": "Directo a tu WhatsApp, completa"
+    },
+    {
+      "titular": "Si abre un link, ya cotiza",
+      "subtitulo": "Guárdalo para tu próximo cliente",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}

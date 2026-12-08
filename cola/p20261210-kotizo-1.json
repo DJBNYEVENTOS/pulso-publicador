@@ -1,0 +1,48 @@
+{
+  "id": "p20261210-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-10",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Así nace un cotizador: empezamos por tu libreta de precios con tachones.",
+  "texto": "Así nace un cotizador: empezamos por tu libreta de precios con tachones.\n\n1️⃣ Pasamos tus productos, paquetes y reglas (mínimos, flete, horas extra) a tu cotizador.\n2️⃣ Le ponemos tu logo y tus colores para que se vea como tu negocio.\n3️⃣ Lo revisas, firmas contrato y carta de aprobación, y hasta entonces se publica.\n\nTu libreta se convierte en un vendedor que contesta a cualquier hora.\n\nGuárdalo para cuando lo necesites.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "Así nace un cotizador: empezamos por tu libreta de precios con tachones.\n\n1️⃣ Pasamos tus productos, paquetes y reglas (mínimos, flete, horas extra) a tu cotizador.\n2️⃣ Le ponemos tu logo y tus colores para que se vea como tu negocio.\n3️⃣ Lo revisas, firmas contrato y carta de aprobación, y hasta entonces se publica.\n\nTu libreta se convierte en un vendedor que contesta a cualquier hora.\n\nGuárdalo para cuando lo necesites.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "Así nace un cotizador: empezamos por tu libreta de precios con tachones.\n\nPasamos tus productos, paquetes y reglas a tu cotizador, le ponemos tu logo y tus colores, y tú lo revisas y apruebas con contrato y carta antes de publicarlo.\n\nTu libreta se convierte en un vendedor que contesta a cualquier hora.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "tiktok": "Así nace un cotizador: de tu libreta con tachones a un link que cotiza solo.",
+    "linkedin": "Digitalizar una lista de precios no empieza con software: empieza con entender las reglas reales del negocio (mínimos, fletes, horas extra) y documentarlas con aprobación del dueño antes de publicar.",
+    "threads": "Así nace un cotizador: empezamos por tu libreta de precios con tachones, la pasamos a tu link con tu logo y tú lo apruebas antes de publicar. ¿Tú dónde tienes tus precios hoy?",
+    "youtube": "Cómo se hace un cotizador web para tu negocio: de la libreta de precios al link de WhatsApp."
+  },
+  "hashtags": "#Kotizo #CotizadorWeb #NegociosMorelia #EmprendedoresMichoacan #Banquetes",
+  "titular": "Tu libreta, convertida en vendedor",
+  "subtitulo": "Así nace un cotizador, paso a paso.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena. Escena 1: libreta ilustrada con precios tachados y una pluma; escena 2: los mismos conceptos apareciendo como tarjetas en el cotizador; escena 3: el cotizador toma colores de una marca de banquetes ficticia. Música libre de derechos, pulso constante.",
+  "escenas": [
+    {
+      "titular": "Tu libreta de precios, con tachones",
+      "subtitulo": "Ahí empieza todo"
+    },
+    {
+      "titular": "La pasamos a tu cotizador",
+      "subtitulo": "Con tus productos y tus reglas"
+    },
+    {
+      "titular": "Tu logo y tus colores",
+      "subtitulo": "Para que se vea como tu negocio"
+    },
+    {
+      "titular": "Lo revisas y lo apruebas",
+      "subtitulo": "Contrato y carta antes de publicar"
+    },
+    {
+      "titular": "Tu libreta, convertida en vendedor",
+      "subtitulo": "Síguenos para ver más",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}

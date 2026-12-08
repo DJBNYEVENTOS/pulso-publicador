@@ -1,0 +1,48 @@
+{
+  "id": "p20261209-bny-1",
+  "marca": "bny",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Tu entrada no empieza con la canción. Empieza con el silencio de antes.",
+  "texto": "Tu entrada no empieza con la canción.\nEmpieza con el silencio de antes.\n\nTres segundos de pausa para que todos volteen a la puerta.\nLa canción no entra desde el inicio: entra desde el verso que habla de ti.\nLa luz baja contigo y sube cuando llegas al altar.\n\nUn secreto de cabina: la canción de tu entrada se elige por el segundo exacto, no por el título.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+  "textos": {
+    "instagram": "Tu entrada no empieza con la canción.\nEmpieza con el silencio de antes.\n\nTres segundos de pausa para que todos volteen a la puerta.\nLa canción no entra desde el inicio: entra desde el verso que habla de ti.\nLa luz baja contigo y sube cuando llegas al altar.\n\nUn secreto de cabina: la canción de tu entrada se elige por el segundo exacto, no por el título.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "facebook": "Tu entrada no empieza con la canción. Empieza con el silencio de antes.\n\nTres segundos de pausa para que todos volteen a la puerta. La canción entra desde el verso que habla de ti, la luz baja contigo y sube cuando llegas al altar.\n\nUn secreto de cabina: la canción de tu entrada se elige por el segundo exacto, no por el título.\n\n🥂 ¿Tu boda es en 2027? Si la apartas antes del 31 de diciembre de 2026, te respetamos el precio de hoy. Pocas fechas por temporada.\n\nNo es un evento, es una Experiencia BNY.\nAparta tu fecha con una propuesta privada por WhatsApp: 786 162 8600",
+    "tiktok": "Tu entrada no empieza con la canción: empieza con el silencio de antes ✨ Se elige por el segundo exacto.",
+    "linkedin": "En una boda, la entrada se diseña al segundo: una pausa de tres segundos, el verso exacto y una luz que acompaña. Los detalles que nadie nota son los que todos recuerdan. Así trabajamos en BNY Eventos.",
+    "threads": "Tu entrada no empieza con la canción. Empieza con el silencio de antes: tres segundos para que todos volteen a la puerta, y luego el verso exacto que habla de ti. ¿Ya sabes cuál sería tu canción?",
+    "youtube": "Entrada de la novia: cómo elegir la canción al segundo exacto. Experiencia BNY."
+  },
+  "hashtags": "#BNYEventos #ExperienciaBNY #BodasMichoacan #DJdeBodas #CdHidalgo",
+  "titular": "Tu entrada, al segundo exacto",
+  "subtitulo": "Se elige por el segundo justo, no por el título.",
+  "cta": "Aparta tu fecha",
+  "plantilla": "cita",
+  "guion": "Identidad fija BNY (#0D0D0F, #A31E55, #F7F2EB; Tinos/Arimo; logo sin cambios). Fondo casi negro o marfil con mucho espacio vacío; titulares centrados, una línea fina en #A31E55 como único acento. Fundidos lentos, una frase por escena. Sin equipo, bocinas ni cabina en cuadro. Fondo negro profundo; puertas de salón en trazo fino marfil que se abren lentamente; un punto de luz cálida al centro. Música libre de derechos: piano lento con una pausa marcada antes de la escena 3.",
+  "escenas": [
+    {
+      "titular": "Tu entrada no empieza con la canción",
+      "subtitulo": "Empieza con el silencio de antes"
+    },
+    {
+      "titular": "Tres segundos de pausa",
+      "subtitulo": "Para que todos volteen a la puerta"
+    },
+    {
+      "titular": "No suena desde el inicio",
+      "subtitulo": "Suena desde el verso que te nombra"
+    },
+    {
+      "titular": "La luz baja contigo",
+      "subtitulo": "Y sube cuando llegas al altar"
+    },
+    {
+      "titular": "Tu entrada, contada al segundo",
+      "subtitulo": "Propuesta privada por WhatsApp",
+      "final": true,
+      "cta": "Aparta tu fecha"
+    }
+  ],
+  "estado": "listo"
+}

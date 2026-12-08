@@ -1,0 +1,48 @@
+{
+  "id": "p20261210-invitaciones-1",
+  "marca": "invitaciones",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "formato": "Reel",
+  "gancho": "Tu tía llega al salón y no pregunta dónde se sienta.",
+  "texto": "Tu tía llega al salón y no pregunta dónde se sienta.\n\nAbre su invitación, toca «Encuentra tu mesa» y ahí está su nombre.\nEn la entrada, su pase QR registra su llegada, aunque no haya internet.\nY tú no tienes que contestar ninguna pregunta: solo llegas a disfrutar.\n\nAsí trabaja la invitación Gala ($3,490 más IVA). Si tu DJ es BNY Eventos, Gala al precio de Premium ($1,790 más IVA).\n\nTus invitaciones, como las imaginas.\nPide tu vista previa: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+  "textos": {
+    "instagram": "Tu tía llega al salón y no pregunta dónde se sienta.\n\nAbre su invitación, toca «Encuentra tu mesa» y ahí está su nombre.\nEn la entrada, su pase QR registra su llegada, aunque no haya internet.\nY tú no tienes que contestar ninguna pregunta: solo llegas a disfrutar.\n\nAsí trabaja la invitación Gala ($3,490 más IVA). Si tu DJ es BNY Eventos, Gala al precio de Premium ($1,790 más IVA).\n\nTus invitaciones, como las imaginas.\nPide tu vista previa: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+    "facebook": "Tu tía llega al salón y no pregunta dónde se sienta.\n\nAbre su invitación, toca «Encuentra tu mesa» y ahí está su nombre. En la entrada, su pase QR registra su llegada aunque no haya internet. Y tú solo llegas a disfrutar.\n\nAsí trabaja la invitación Gala ($3,490 más IVA). Si tu DJ es BNY Eventos, Gala al precio de Premium ($1,790 más IVA).\n\nTus invitaciones, como las imaginas.\nPide tu vista previa: WhatsApp 786 162 8600 · invitacionesbny.netlify.app",
+    "tiktok": "Tu tía llega y ya sabe dónde sentarse: Encuentra tu mesa y pase QR en tu invitación ✨",
+    "linkedin": "En eventos grandes, el acomodo de invitados genera filas y preguntas. Con plano del salón, Encuentra tu mesa y pase QR con registro sin internet, la invitación digital resuelve la logística de la entrada.",
+    "threads": "Tu tía llega al salón y no pregunta dónde se sienta: abre su invitación, toca «Encuentra tu mesa» y listo. ¿En tu familia quién siempre pregunta?",
+    "youtube": "Invitación digital con Encuentra tu mesa y pase QR: así llega cada invitado a su lugar."
+  },
+  "hashtags": "#InvitacionesBNY #InvitacionDigital #BNYEventos #BodasMichoacan #FiestaEnVivo",
+  "titular": "Ya saben dónde sentarse",
+  "subtitulo": "Encuentra tu mesa y pase QR, en la misma invitación.",
+  "cta": "Elige tu modelo",
+  "plantilla": "impacto",
+  "guion": "Identidad fija Invitaciones (#1F2328, #C2186A, #F8F7F4, #8E9399; Cormorant Garamond / Jost; logo sin cambios). Fondo marfil, titular en Cormorant centrado con mucho aire; celular mostrando la invitación (ilustrada, sin personas reales ni niños). Escena 2: celular con la sección Encuentra tu mesa y un plano de salón ilustrado; escena 3: pase QR en pantalla. Fundidos suaves, música libre de derechos: piano y cuerdas ligeras.",
+  "escenas": [
+    {
+      "titular": "Tu tía llega y no pregunta nada",
+      "subtitulo": "Ya sabe dónde se sienta"
+    },
+    {
+      "titular": "Abre su invitación en la entrada",
+      "subtitulo": "Encuentra tu mesa, con su nombre"
+    },
+    {
+      "titular": "Su pase QR, en un toque",
+      "subtitulo": "Registro de llegadas, aun sin internet"
+    },
+    {
+      "titular": "Tú solo llegas a disfrutar",
+      "subtitulo": "Nadie te busca para preguntar"
+    },
+    {
+      "titular": "Así trabaja la invitación Gala",
+      "subtitulo": "Pide tu vista previa por WhatsApp",
+      "final": true,
+      "cta": "Elige tu modelo"
+    }
+  ],
+  "estado": "listo"
+}
