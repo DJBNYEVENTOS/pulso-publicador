@@ -2,23 +2,23 @@
   "id": "pb-precio-2026",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-08T03:33:35.244Z",
+  "actualizado": "2026-12-08T09:49:06.254Z",
   "duracion": 15.3,
   "instagram": {
-    "views": 274,
+    "views": 275,
     "reach": 230,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5123,
-    "ig_reels_video_view_total_time": 1198850
+    "ig_reels_avg_watch_time": 5108,
+    "ig_reels_video_view_total_time": 1200428
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 33.5,
+    "vistoPromedioInstagram": 33.4,
     "interaccionInstagram": 0.87,
-    "vistas": 274
+    "vistas": 275
   }
 }
