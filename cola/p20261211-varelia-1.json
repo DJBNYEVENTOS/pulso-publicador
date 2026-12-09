@@ -1,0 +1,52 @@
+{
+  "id": "p20261211-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "formato": "Reel",
+  "gancho": "4 señales de que tu tarifa 2027 ya tiene que subir.",
+  "texto": "4 señales de que tu tarifa 2027 ya tiene que subir.\n\n1. Tu agenda 2027 ya se está llenando y tu tarifa sigue igual.\n2. Cada boda te pide más horas, pero tu precio no lo refleja.\n3. Las parejas ya no regatean: te eligen por tu criterio.\n4. Otras planners te recomiendan. Tu oficio ya tiene nombre.\n\nSi te viste en dos o más, tu próxima propuesta ya merece otro número. Y operar como estudio ayuda a sostenerlo.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+  "textos": {
+    "facebook": "4 señales de que tu tarifa 2027 ya tiene que subir:\n\n1. Tu agenda 2027 ya se está llenando.\n2. Cada boda te pide más horas.\n3. Las parejas ya no regatean: te eligen por tu criterio.\n4. Otras planners te recomiendan.\n\nSi te viste en dos o más, tu próxima propuesta ya merece otro número.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+    "instagram": "4 señales de que tu tarifa 2027 ya tiene que subir.\n\n1. Tu agenda 2027 ya se está llenando y tu tarifa sigue igual.\n2. Cada boda te pide más horas, pero tu precio no lo refleja.\n3. Las parejas ya no regatean: te eligen por tu criterio.\n4. Otras planners te recomiendan. Tu oficio ya tiene nombre.\n\nSi te viste en dos o más, tu próxima propuesta ya merece otro número. Y operar como estudio ayuda a sostenerlo.\n\nGuárdalo para tu próxima boda o mándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nEl centro de operación de tu estudio.",
+    "linkedin": "Señales para revisar la tarifa de un servicio profesional: demanda anticipada, más horas por proyecto, menos negociación de precio y recomendaciones entre colegas. Para las wedding planners, enero es el momento de ajustar.",
+    "threads": "4 señales de que tu tarifa 2027 tiene que subir: agenda llenándose, más horas por boda, parejas que ya no regatean y colegas que te recomiendan. ¿Cuántas te tocan?",
+    "tiktok": "4 señales de que tu tarifa de wedding planner para 2027 tiene que subir. Mándaselo a otra planner.",
+    "youtube": "Wedding planner: 4 señales para subir tu tarifa en 2027."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #OrganizadoraDeBodas #WeddingPlanner",
+  "titular": "4 señales para subir tu tarifa",
+  "subtitulo": "Antes de mandar tu próxima propuesta de 2027.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia (#24221F, #B8955A, #F6F1E8; Playfair Display / Manrope). Fondo marfil, tipografía de revista, línea dorada fina. Una idea por escena, fundidos suaves. Numerales 1-4 grandes en Playfair dorado sobre marfil; escena final con mockup del portal del estudio en celular. Música libre de derechos: piano con cuerdas ligeras.",
+  "escenas": [
+    {
+      "subtitulo": "Antes de tu próxima propuesta",
+      "titular": "4 señales para subir tu tarifa 2027"
+    },
+    {
+      "subtitulo": "Y tu tarifa sigue igual",
+      "titular": "1. Tu agenda 2027 ya se llena"
+    },
+    {
+      "subtitulo": "Pero tu precio no lo dice",
+      "titular": "2. Cada boda te pide más horas"
+    },
+    {
+      "subtitulo": "Te eligen por tu criterio",
+      "titular": "3. Las parejas ya no regatean"
+    },
+    {
+      "subtitulo": "Tu oficio ya tiene nombre",
+      "titular": "4. Otras planners te recomiendan"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Mándaselo a otra planner",
+      "titular": "Tu estudio vale lo que cobras"
+    }
+  ],
+  "estado": "listo"
+}
