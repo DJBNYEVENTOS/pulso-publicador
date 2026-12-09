@@ -1,0 +1,21 @@
+{
+ "id": "d1210-tarjeta",
+ "marca": "bny",
+ "fecha": "2026-12-10",
+ "hora": "19:00",
+ "formato": "Carrusel",
+ "titular": "Tarjeta navideña para empresas",
+ "texto": "Este año, manda a tus clientes una tarjeta navideña que sí van a abrir. 🎄\n\nCon tu logotipo, llega por WhatsApp con el nombre de cada cliente y se juega en el celular: decoran el árbol, agitan la bola de nieve o abren un calendario de Adviento.\n\nDesde $990 más IVA, lista en 2 días hábiles. Te mandamos una vista previa con tu logo sin costo.\n\n👉 Escribe TARJETA al WhatsApp 786 162 8600",
+ "hashtags": "#TarjetaNavideña #Empresas #Navidad2026 #BNYEventos #Michoacan",
+ "cta": "Escribe por WhatsApp",
+ "pilar": "Estrategia diciembre 2026: llamada a contratar",
+ "redes": [
+  "facebook",
+  "instagram"
+ ],
+ "estado": "listo",
+ "imagenesFijas": [
+  "biblioteca/bny/dic2026/02_tarjeta.jpg",
+  "biblioteca/bny/dic2026/08_google.jpg"
+ ]
+}
