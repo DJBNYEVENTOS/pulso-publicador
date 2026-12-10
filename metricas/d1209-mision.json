@@ -2,11 +2,11 @@
   "id": "d1209-mision",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-10T13:16:25.667Z",
+  "actualizado": "2026-12-10T19:31:29.994Z",
   "duracion": null,
   "instagram": {
-    "views": 25,
-    "reach": 10,
+    "views": 29,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -16,6 +16,6 @@
   "facebook": {},
   "derivados": {
     "interaccionInstagram": 0,
-    "vistas": 25
+    "vistas": 29
   }
 }
