@@ -2,11 +2,11 @@
   "id": "d1211-precio",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-12T07:16:19.093Z",
+  "actualizado": "2026-12-12T13:31:26.750Z",
   "duracion": null,
   "instagram": {
-    "views": 59,
-    "reach": 39,
+    "views": 64,
+    "reach": 41,
     "likes": 0,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 5.13,
-    "vistas": 59
+    "interaccionInstagram": 4.88,
+    "vistas": 64
   }
 }
