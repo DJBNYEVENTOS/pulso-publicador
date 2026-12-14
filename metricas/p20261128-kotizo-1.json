@@ -2,11 +2,11 @@
   "id": "p20261128-kotizo-1",
   "marca": "kotizo",
   "formato": "Reel",
-  "actualizado": "2026-12-13T23:16:27.907Z",
+  "actualizado": "2026-12-14T05:16:49.400Z",
   "duracion": 16.9,
   "instagram": {
-    "views": 3,
-    "reach": 3,
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -18,7 +18,6 @@
   "facebook": {},
   "derivados": {
     "vistoPromedioInstagram": 4,
-    "interaccionInstagram": 0,
-    "vistas": 3
+    "vistas": 0
   }
 }
