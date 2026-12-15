@@ -1,0 +1,48 @@
+{
+  "id": "p20261216-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "La primera cita define la boda. Haz estas 7 preguntas.",
+  "texto": "La primera cita define la boda. Haz estas 7 preguntas.\n\nLas 7 preguntas de la primera cita con la pareja:\n\n1. ¿Cómo se imaginan la noche cuando todo termine?\n2. ¿Qué no quieren que pase por nada?\n3. ¿Quién más participa en las decisiones?\n4. ¿Qué es lo único que no negocian?\n5. ¿Con qué rango de inversión se sienten cómodos?\n6. ¿Ya tienen fecha y lugar, o empezamos por ahí?\n7. ¿Cómo prefieren que nos comuniquemos?\n\nLas respuestas te dicen si esa boda es para tu estudio. En Varelia quedan guardadas en el portal de la pareja desde el primer día.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "instagram": "La primera cita define la boda. Haz estas 7 preguntas.\n\nLas 7 preguntas de la primera cita con la pareja:\n\n1. ¿Cómo se imaginan la noche cuando todo termine?\n2. ¿Qué no quieren que pase por nada?\n3. ¿Quién más participa en las decisiones?\n4. ¿Qué es lo único que no negocian?\n5. ¿Con qué rango de inversión se sienten cómodos?\n6. ¿Ya tienen fecha y lugar, o empezamos por ahí?\n7. ¿Cómo prefieren que nos comuniquemos?\n\nLas respuestas te dicen si esa boda es para tu estudio. En Varelia quedan guardadas en el portal de la pareja desde el primer día.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "facebook": "La primera cita define la boda. Haz estas 7 preguntas.\n\nLas 7 preguntas de la primera cita: cómo se imaginan la noche, qué no quieren que pase, quién más decide, qué no negocian, con qué rango se sienten cómodos, si ya tienen fecha y lugar y cómo prefieren comunicarse. Las respuestas te dicen si esa boda es para tu estudio.\n\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app",
+    "tiktok": "7 preguntas para tu primera cita con la pareja. La 3 te ahorra muchos dolores de cabeza 💍",
+    "linkedin": "La primera reunión con una pareja es también una evaluación de ajuste: expectativas, tomadores de decisión, no negociables, rango de inversión y canal de comunicación. Documentarlas desde el inicio ordena todo el proyecto.",
+    "threads": "Planners: ¿qué pregunta nunca falta en su primera cita con una pareja? La mía es «¿quién más decide?».",
+    "youtube": "Wedding planner: 7 preguntas para la primera cita con la pareja."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #OrganizadoraDeBodas #PlaneacionDeBodas",
+  "titular": "7 preguntas de la primera cita",
+  "subtitulo": "Las que te dicen si esa boda es para tu estudio.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Una pregunta por escena en serif editorial grande, numeración fina, fondo marfil con una libreta y una pluma sugeridas. Escena final: vista del portal de la pareja con las respuestas guardadas y la URL. Música suave libre de derechos.",
+  "escenas": [
+    {
+      "titular": "7 preguntas para la primera cita",
+      "subtitulo": "Guárdalas para tu próxima pareja"
+    },
+    {
+      "titular": "¿Cómo se imaginan la noche?",
+      "subtitulo": "Y ¿qué no quieren que pase?"
+    },
+    {
+      "titular": "¿Quién más decide?",
+      "subtitulo": "Mamá, papá, padrinos…"
+    },
+    {
+      "titular": "¿Qué es lo que no negocian?",
+      "subtitulo": "Y ¿con qué rango se sienten cómodos?"
+    },
+    {
+      "titular": "Las respuestas, en su portal",
+      "subtitulo": "Prueba 14 días gratis",
+      "final": true,
+      "cta": "Prueba 14 días gratis"
+    }
+  ],
+  "estado": "listo"
+}

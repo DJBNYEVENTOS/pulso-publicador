@@ -1,0 +1,48 @@
+{
+  "id": "p20261215-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-15",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "Así se cotizan 100 sillas en 2026: el cliente lo hace solo.",
+  "texto": "Así se cotizan 100 sillas en 2026: el cliente lo hace solo.\n\nAntes: «¿cuánto 100 sillas?», «¿y con mantel?», «¿y el flete?»… y tú contestando uno por uno.\n\nAhora:\n1️⃣ Tu cliente abre tu link.\n2️⃣ Elige sillas, mesas, mantelería y flete con tus precios.\n3️⃣ Te llega a WhatsApp el pedido completo con el total.\n\nTú solo confirmas la fecha y apartas.\nMira la demo de renta de mobiliario en el link.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "Así se cotizan 100 sillas en 2026: el cliente lo hace solo.\n\nAntes: «¿cuánto 100 sillas?», «¿y con mantel?», «¿y el flete?»… y tú contestando uno por uno.\n\nAhora:\n1️⃣ Tu cliente abre tu link.\n2️⃣ Elige sillas, mesas, mantelería y flete con tus precios.\n3️⃣ Te llega a WhatsApp el pedido completo con el total.\n\nTú solo confirmas la fecha y apartas.\nMira la demo de renta de mobiliario en el link.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "Así se cotizan 100 sillas en 2026: el cliente lo hace solo.\n\nAntes: «¿cuánto 100 sillas?», «¿y con mantel?», «¿y el flete?», y tú contestando uno por uno. Ahora tu cliente abre tu link, elige con tus precios y te llega a WhatsApp el pedido completo con el total. Tú solo confirmas y apartas.\n\nCompártelo con alguien que todavía cotiza a mano.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "tiktok": "100 sillas, mesas y flete: tu cliente lo cotiza solo y te llega el total a WhatsApp. Demo en el link 👆",
+    "linkedin": "Demo para renta de mobiliario: el cliente arma su pedido (sillas, mesas, mantelería, flete) con los precios del negocio y el resumen llega por WhatsApp con el total. Menos ida y vuelta, respuestas consistentes y más tiempo para operar.",
+    "threads": "Si rentas mobiliario, ¿cuántas veces a la semana contestas «¿cuánto 100 sillas?»? Hicimos una demo donde el cliente lo cotiza solo y te llega el total por WhatsApp. ¿Qué pieza te piden más?",
+    "youtube": "Cotizador para renta de mobiliario: así cotiza tu cliente 100 sillas solo."
+  },
+  "hashtags": "#Kotizo #RentaDeMobiliario #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "100 sillas, cotizadas solas",
+  "subtitulo": "Tu cliente elige, ve el total y te escribe listo para apartar.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: titular grande y un contador de sillas que sube a 100. Escenas 2-4: pantalla de celular con un cotizador de una renta de mobiliario ficticia (sillas, mesas, mantelería, flete) y el total que se actualiza; burbuja de WhatsApp con el resumen. Escena final: cta en rosa y la URL. Música libre de derechos con pulso ligero.",
+  "escenas": [
+    {
+      "titular": "Así se cotizan 100 sillas en 2026",
+      "subtitulo": "Sin esperar a que contestes"
+    },
+    {
+      "titular": "Tu cliente elige sillas y mesas",
+      "subtitulo": "Con tus fotos y tus precios"
+    },
+    {
+      "titular": "Suma mantelería y flete",
+      "subtitulo": "El total aparece al instante"
+    },
+    {
+      "titular": "Te llega por WhatsApp, completo",
+      "subtitulo": "Fecha, lugar, piezas y total"
+    },
+    {
+      "titular": "Tú solo confirmas y apartas",
+      "subtitulo": "Quiero mi cotizador",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}

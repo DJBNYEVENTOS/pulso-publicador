@@ -1,0 +1,48 @@
+{
+  "id": "p20261217-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-17",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Enero: subes tus precios y tienes que avisarle a 40 chats.",
+  "texto": "Enero: subes tus precios y tienes que avisarle a 40 chats.\n\n«Pero en noviembre me dijiste otro precio.»\nSi cotizas a mano, enero es eso: capturas viejas, notas en la libreta y discusiones.\n\nCon un cotizador:\n✔️ Cambias tu lista de precios una sola vez.\n✔️ Todos tus clientes cotizan con el precio nuevo desde ese momento.\n✔️ Cada cotización queda con su fecha, para que nadie se confunda.\n\nEmpieza 2027 con precios claros.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "Enero: subes tus precios y tienes que avisarle a 40 chats.\n\n«Pero en noviembre me dijiste otro precio.»\nSi cotizas a mano, enero es eso: capturas viejas, notas en la libreta y discusiones.\n\nCon un cotizador:\n✔️ Cambias tu lista de precios una sola vez.\n✔️ Todos tus clientes cotizan con el precio nuevo desde ese momento.\n✔️ Cada cotización queda con su fecha, para que nadie se confunda.\n\nEmpieza 2027 con precios claros.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "Enero: subes tus precios y tienes que avisarle a 40 chats.\n\n«Pero en noviembre me dijiste otro precio.» Si cotizas a mano, enero es eso. Con un cotizador cambias tu lista una sola vez y desde ese momento todos tus clientes cotizan con el precio nuevo, con la fecha de cada cotización a la vista.\n\nCompártelo con alguien que todavía cotiza a mano.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "tiktok": "¿Subes precios en enero? Cambia tu lista una vez y tu cotizador ya cotiza con los nuevos. Sin discusiones.",
+    "linkedin": "El ajuste anual de precios es un momento delicado para negocios que cotizan por chat. Centralizar la lista de precios en un cotizador web permite actualizarla una vez y que cada cotización quede fechada y consistente.",
+    "threads": "Pregunta honesta: ¿vas a subir tus precios en enero? ¿Cómo le vas a avisar a quienes ya te pidieron cotización en diciembre?",
+    "youtube": "Cómo actualizar tus precios en enero sin pelear con tus clientes."
+  },
+  "hashtags": "#Kotizo #NegociosMichoacan #EmprendedoresMichoacan #RentaDeMobiliario #VentasPorWhatsApp",
+  "titular": "¿Subes precios en enero?",
+  "subtitulo": "Cambias tu lista una vez y el cotizador ya cotiza con precios nuevos.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: calendario que pasa de diciembre a enero y una etiqueta de precio que cambia. Escena 2: burbuja de chat con la frase entre comillas. Escenas 3-4: lista de precios en un celular que se edita y un cotizador ficticio que muestra el total nuevo. Final: cta y URL.",
+  "escenas": [
+    {
+      "titular": "Enero: subes tus precios",
+      "subtitulo": "Y 40 chats con el precio viejo"
+    },
+    {
+      "titular": "«Pero en noviembre me dijiste otro»",
+      "subtitulo": "La conversación que nadie quiere"
+    },
+    {
+      "titular": "Cambias tu lista una sola vez",
+      "subtitulo": "Desde tu celular"
+    },
+    {
+      "titular": "Todos cotizan con el precio nuevo",
+      "subtitulo": "Desde el primer minuto"
+    },
+    {
+      "titular": "Empieza 2027 con precios claros",
+      "subtitulo": "Quiero mi cotizador",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}
