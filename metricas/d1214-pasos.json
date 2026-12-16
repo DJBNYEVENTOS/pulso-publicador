@@ -2,11 +2,11 @@
   "id": "d1214-pasos",
   "marca": "bny",
   "formato": "Carrusel",
-  "actualizado": "2026-12-16T14:02:17.359Z",
+  "actualizado": "2026-12-16T20:16:27.098Z",
   "duracion": null,
   "instagram": {
-    "views": 41,
-    "reach": 10,
+    "views": 44,
+    "reach": 11,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 10,
-    "vistas": 41
+    "interaccionInstagram": 9.09,
+    "vistas": 44
   }
 }
