@@ -1,0 +1,48 @@
+{
+  "id": "p20261218-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-18",
+  "hora": "19:30",
+  "formato": "Reel",
+  "gancho": "El cronograma del día D en 6 bloques. Guárdalo.",
+  "texto": "El cronograma del día D en 6 bloques. Guárdalo.\n\nCronograma del día D en 6 bloques:\n\n1. Montaje: cada proveedor con su hora de llegada.\n2. Arreglo: novia, novio, fotos de detalles.\n3. Ceremonia: hora real y margen de 15 minutos.\n4. Coctel: traslado, música y fotos de familia.\n5. Recepción: entrada, cena, primer baile, brindis.\n6. Cierre: último tema, desmontaje y entrega de objetos.\n\nEn Varelia lo armas una vez y lo compartes con el link del día de la boda: florista, DJ, banquete y foto ven la misma versión.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "El cronograma del día D en 6 bloques. Guárdalo.\n\nCronograma del día D en 6 bloques: montaje, arreglo, ceremonia, coctel, recepción y cierre, cada uno con hora y responsable. En Varelia lo compartes con el link del día de la boda y todos tus proveedores ven la misma versión.\n\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app",
+    "instagram": "El cronograma del día D en 6 bloques. Guárdalo.\n\nCronograma del día D en 6 bloques:\n\n1. Montaje: cada proveedor con su hora de llegada.\n2. Arreglo: novia, novio, fotos de detalles.\n3. Ceremonia: hora real y margen de 15 minutos.\n4. Coctel: traslado, música y fotos de familia.\n5. Recepción: entrada, cena, primer baile, brindis.\n6. Cierre: último tema, desmontaje y entrega de objetos.\n\nEn Varelia lo armas una vez y lo compartes con el link del día de la boda: florista, DJ, banquete y foto ven la misma versión.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Un cronograma estandarizado por bloques reduce errores de coordinación el día del evento. Compartir una sola versión actualizada con todos los proveedores elimina las discrepancias entre chats.",
+    "threads": "Mi estructura de cronograma del día D: montaje, arreglo, ceremonia, coctel, recepción y cierre. ¿Ustedes le agregan algún bloque?",
+    "tiktok": "Cronograma del día D en 6 bloques: montaje, arreglo, ceremonia, coctel, recepción y cierre. Guárdalo 📌",
+    "youtube": "Cronograma del día de la boda: plantilla en 6 bloques para wedding planners."
+  },
+  "hashtags": "#Varelia #WeddingPlanner #WeddingPlannerGuadalajara #OrganizadoraDeBodas #BodasMexico",
+  "titular": "Tu cronograma del día D",
+  "subtitulo": "Seis bloques que todos tus proveedores leen igual.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Línea de tiempo vertical que se dibuja bloque por bloque, horas en tipografía fina, fondo marfil. Escena final: vista del link del día de la boda en un celular y la URL.",
+  "escenas": [
+    {
+      "subtitulo": "Guárdalo para tu próxima boda",
+      "titular": "Cronograma del día D en 6 bloques"
+    },
+    {
+      "subtitulo": "Proveedores con hora de llegada",
+      "titular": "1. Montaje y 2. arreglo"
+    },
+    {
+      "subtitulo": "Con margen de 15 minutos",
+      "titular": "3. Ceremonia y 4. coctel"
+    },
+    {
+      "subtitulo": "Primer baile, brindis, último tema",
+      "titular": "5. Recepción y 6. cierre"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Un solo link para todos"
+    }
+  ],
+  "estado": "listo"
+}
