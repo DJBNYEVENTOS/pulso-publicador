@@ -1,0 +1,48 @@
+{
+  "id": "p20261219-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-19",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Diciembre: las parejas de 2027 te piden precio de foto y video. Todas a la vez.",
+  "texto": "Diciembre: las parejas de 2027 te piden precio de foto y video. Todas a la vez.\n\nEs temporada de pedidas y tu WhatsApp lo sabe: «¿cuánto por foto y video?», «¿y con dron?», «¿y si son 10 horas?».\n\nCon un cotizador para fotógrafos:\n📸 La pareja elige horas, segundo fotógrafo, video, dron y álbum.\n📸 Ve el total con tus precios, al momento.\n📸 Te llega el resumen a WhatsApp, listo para apartar fecha.\n\nTú sigues editando. Ellos ya saben cuánto es.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Diciembre: las parejas de 2027 te piden precio de foto y video. Todas a la vez.\n\nEs temporada de pedidas: «¿cuánto por foto y video?», «¿y con dron?». Con un cotizador para fotógrafos, la pareja elige horas, video, dron y álbum, ve el total con tus precios y te llega el resumen a WhatsApp, listo para apartar fecha.\n\nCompártelo con alguien que todavía cotiza a mano.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Diciembre: las parejas de 2027 te piden precio de foto y video. Todas a la vez.\n\nEs temporada de pedidas y tu WhatsApp lo sabe: «¿cuánto por foto y video?», «¿y con dron?», «¿y si son 10 horas?».\n\nCon un cotizador para fotógrafos:\n📸 La pareja elige horas, segundo fotógrafo, video, dron y álbum.\n📸 Ve el total con tus precios, al momento.\n📸 Te llega el resumen a WhatsApp, listo para apartar fecha.\n\nTú sigues editando. Ellos ya saben cuánto es.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "Para fotógrafos y videógrafos de bodas, diciembre concentra las solicitudes de la siguiente temporada. Un cotizador por paquetes reduce el ida y vuelta y deja cada solicitud con fecha, horas y extras definidos.",
+    "threads": "Fotógrafos de bodas: ¿cuántas cotizaciones de 2027 llevan este mes? ¿Cuál es el extra que más les preguntan: dron, segundo fotógrafo o álbum?",
+    "tiktok": "Fotógrafo: las parejas de 2027 ya preguntan. Que armen su paquete solas y te llegue listo a WhatsApp 📸",
+    "youtube": "Cotizador para fotógrafos de bodas: así arma su paquete una pareja 2027."
+  },
+  "hashtags": "#Kotizo #FotografoDeBodas #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "Foto y video: cotiza 2027 sin desvelarte",
+  "subtitulo": "La pareja arma su paquete y te llega lista para apartar.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: notificaciones de WhatsApp que se apilan con «¿cuánto por foto y video?». Escenas 2-4: cotizador ficticio de un estudio de foto con casillas de horas, video, dron y álbum; total que cambia; burbuja de resumen. Final: cta y URL.",
+  "escenas": [
+    {
+      "subtitulo": "Todas a la vez, en diciembre",
+      "titular": "Las parejas de 2027 ya preguntan"
+    },
+    {
+      "subtitulo": "Cada una quiere algo distinto",
+      "titular": "Horas, segundo fotógrafo, dron…"
+    },
+    {
+      "subtitulo": "Con tus precios y tus opciones",
+      "titular": "Ellas arman su paquete solas"
+    },
+    {
+      "subtitulo": "Fecha, horas, extras y total",
+      "titular": "Te llega el resumen a WhatsApp"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "Tú contestas para apartar fecha"
+    }
+  ],
+  "estado": "listo"
+}

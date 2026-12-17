@@ -1,0 +1,52 @@
+{
+  "id": "p20261219-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Cierras del 24 al 2. ¿Ya les avisaste a tus parejas?",
+  "texto": "Cierras del 24 al 2. ¿Ya les avisaste a tus parejas?\n\nSi no, en Navidad te van a escribir veinte. Este es el aviso que manda un estudio de alto nivel, en 4 partes:\n\n1. Las fechas exactas: del 24 de diciembre al 2 de enero.\n2. Qué hacer si algo urge: un solo número, solo para bodas de esa semana.\n3. Lo que queda pendiente: su próximo pago y su próxima cita, con fecha.\n4. Cuándo regresas, y que su boda ya está en tu agenda de enero.\n\nEn Varelia cada pareja ve en su portal su próximo pago, su checklist y sus proveedores. Tu aviso solo tiene que decir cuándo vuelves.\n\nGuárdalo para mandarlo esta semana.\nMándaselo a otra planner que también merece descansar.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "instagram": "Cierras del 24 al 2. ¿Ya les avisaste a tus parejas?\n\nSi no, en Navidad te van a escribir veinte. Este es el aviso que manda un estudio de alto nivel, en 4 partes:\n\n1. Las fechas exactas: del 24 de diciembre al 2 de enero.\n2. Qué hacer si algo urge: un solo número, solo para bodas de esa semana.\n3. Lo que queda pendiente: su próximo pago y su próxima cita, con fecha.\n4. Cuándo regresas, y que su boda ya está en tu agenda de enero.\n\nEn Varelia cada pareja ve en su portal su próximo pago, su checklist y sus proveedores. Tu aviso solo tiene que decir cuándo vuelves.\n\nGuárdalo para mandarlo esta semana.\nMándaselo a otra planner que también merece descansar.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "facebook": "Cierras del 24 al 2. ¿Ya les avisaste a tus parejas?\n\nUn buen aviso de vacaciones tiene 4 partes: las fechas exactas, qué hacer si algo urge, lo que queda pendiente (próximo pago y próxima cita) y cuándo regresas. Así descansas sin veinte mensajes en Navidad.\n\nEn Varelia cada pareja ve en su portal su próximo pago, su checklist y sus proveedores.\n\nMándaselo a otra planner que también merece descansar.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app",
+    "tiktok": "Cierras del 24 al 2: fechas, urgencias, pendientes y regreso. El aviso para tus parejas en 4 partes. Guárdalo 📌",
+    "linkedin": "Comunicar el cierre de fin de año con anticipación protege la relación con el cliente: fechas exactas, un canal para urgencias, pendientes con fecha y día de regreso. Cuando la información de cada boda vive en un portal, el aviso se reduce a una línea.",
+    "threads": "Antes de cerrar por vacaciones, mi aviso a las parejas lleva 4 cosas: fechas exactas, un número solo para urgencias, su próximo pago y cita con fecha, y cuándo regreso. ¿Ustedes cierran entre Navidad y Año Nuevo o siguen contestando?",
+    "youtube": "Aviso de vacaciones para wedding planners: qué decirle a tus parejas antes de cerrar en diciembre."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #OrganizadoraDeBodas #WeddingPlanner",
+  "titular": "Tu aviso de cierre de año",
+  "subtitulo": "Cuatro partes para descansar sin veinte chats en Navidad.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena; nada saturado. Escena 1: calendario de diciembre con el 24 al 2 marcado con una línea fina. Escenas 2-5: numeral grande en serif y la frase debajo, como una nota de agenda. Escena final: portal de la pareja en un celular sobre una mesa con una taza, luz cálida, y la URL.",
+  "escenas": [
+    {
+      "titular": "Cierras del 24 al 2. ¿Ya avisaste?",
+      "subtitulo": "Guárdalo para mandarlo esta semana"
+    },
+    {
+      "titular": "1. Las fechas exactas",
+      "subtitulo": "Del 24 de diciembre al 2 de enero"
+    },
+    {
+      "titular": "2. Qué hacer si algo urge",
+      "subtitulo": "Un número, solo para bodas de esa semana"
+    },
+    {
+      "titular": "3. Lo que queda pendiente",
+      "subtitulo": "Próximo pago y próxima cita, con fecha"
+    },
+    {
+      "titular": "4. Cuándo regresas",
+      "subtitulo": "Su boda ya está en tu agenda de enero"
+    },
+    {
+      "titular": "Descansa. Su portal sigue al día.",
+      "subtitulo": "Prueba 14 días gratis",
+      "final": true,
+      "cta": "Prueba 14 días gratis"
+    }
+  ],
+  "estado": "listo"
+}
