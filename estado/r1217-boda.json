@@ -1,0 +1,25 @@
+{
+  "id": "r1217-boda",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1468014615311967",
+      "url": "https://www.facebook.com/145245832842598/videos/1468014615311967",
+      "en": "2026-12-18T01:01:32.940Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18441207436146283",
+      "url": "https://www.instagram.com/reel/DhEhtDRBR8w/",
+      "en": "2026-12-18T01:02:37.167Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7720443106323220500",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-18T01:02:40.697Z"
+    }
+  }
+}
