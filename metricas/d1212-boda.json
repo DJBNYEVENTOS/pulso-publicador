@@ -2,11 +2,11 @@
   "id": "d1212-boda",
   "marca": "bny",
   "formato": "Carrusel",
-  "actualizado": "2026-12-18T16:16:43.635Z",
+  "actualizado": "2026-12-18T22:18:03.943Z",
   "duracion": null,
   "instagram": {
     "views": 112,
-    "reach": 40,
+    "reach": 41,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 7.5,
+    "interaccionInstagram": 7.32,
     "vistas": 112
   }
 }
