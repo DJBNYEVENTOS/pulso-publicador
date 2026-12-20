@@ -2,23 +2,23 @@
   "id": "p20261202-bny-1",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-20T11:17:12.560Z",
+  "actualizado": "2026-12-20T17:17:33.288Z",
   "duracion": 14.4,
   "instagram": {
-    "views": 59,
-    "reach": 32,
+    "views": 60,
+    "reach": 33,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3814,
-    "ig_reels_video_view_total_time": 125867
+    "ig_reels_avg_watch_time": 3721,
+    "ig_reels_video_view_total_time": 126523
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 26.5,
+    "vistoPromedioInstagram": 25.8,
     "interaccionInstagram": 0,
-    "vistas": 59
+    "vistas": 60
   }
 }
