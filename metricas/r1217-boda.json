@@ -2,23 +2,23 @@
   "id": "r1217-boda",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-19T20:32:39.714Z",
+  "actualizado": "2026-12-20T02:47:19.900Z",
   "duracion": 33,
   "instagram": {
-    "views": 86,
-    "reach": 135,
+    "views": 87,
+    "reach": 136,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5763,
-    "ig_reels_video_view_total_time": 426463
+    "ig_reels_avg_watch_time": 5721,
+    "ig_reels_video_view_total_time": 429103
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 17.5,
-    "interaccionInstagram": 2.22,
-    "vistas": 86
+    "vistoPromedioInstagram": 17.3,
+    "interaccionInstagram": 2.21,
+    "vistas": 87
   }
 }
