@@ -2,10 +2,10 @@
   "id": "d1216-invitacion",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-20T14:46:46.757Z",
+  "actualizado": "2026-12-20T21:02:13.118Z",
   "duracion": null,
   "instagram": {
-    "views": 36,
+    "views": 37,
     "reach": 18,
     "likes": 1,
     "comments": 0,
@@ -16,6 +16,6 @@
   "facebook": {},
   "derivados": {
     "interaccionInstagram": 5.56,
-    "vistas": 36
+    "vistas": 37
   }
 }
