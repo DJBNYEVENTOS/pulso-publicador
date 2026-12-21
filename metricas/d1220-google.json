@@ -2,19 +2,20 @@
   "id": "d1220-google",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-21T01:01:57.351Z",
+  "actualizado": "2026-12-21T07:04:33.400Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 73,
+    "reach": 36,
     "likes": 0,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0
+    "total_interactions": 2
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 5.56,
+    "vistas": 73
   }
 }
