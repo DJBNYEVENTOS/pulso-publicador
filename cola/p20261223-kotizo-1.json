@@ -1,0 +1,48 @@
+{
+  "id": "p20261223-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-23",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "«¿Cuánto por pintar mi casa?» Y no te dicen ni los metros.",
+  "texto": "«¿Cuánto por pintar mi casa?» Y no te dicen ni los metros.\n\nContestas: «¿cuántos metros son?». Luego: «¿interior o exterior?». Luego: «¿ya está resanada?».\n\nCuando por fin tienes los datos, ya es de noche y todavía falta hacer la cuenta.\n\nCon un cotizador para pintores:\n🎨 El cliente pone metros, manos y tipo de pintura.\n🎨 Marca si hay que resanar o proteger muebles.\n🎨 Ve un estimado con tus precios y te llega todo a WhatsApp.\n\nTú solo agendas la visita para confirmar medidas.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "instagram": "«¿Cuánto por pintar mi casa?» Y no te dicen ni los metros.\n\nContestas: «¿cuántos metros son?». Luego: «¿interior o exterior?». Luego: «¿ya está resanada?».\n\nCuando por fin tienes los datos, ya es de noche y todavía falta hacer la cuenta.\n\nCon un cotizador para pintores:\n🎨 El cliente pone metros, manos y tipo de pintura.\n🎨 Marca si hay que resanar o proteger muebles.\n🎨 Ve un estimado con tus precios y te llega todo a WhatsApp.\n\nTú solo agendas la visita para confirmar medidas.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "facebook": "«¿Cuánto por pintar mi casa?» Y no te dicen ni los metros.\n\nCon un cotizador para pintores, tu cliente pone metros, manos y tipo de pintura, ve un estimado con tus precios y te llega todo a WhatsApp. Tú solo agendas la visita para confirmar medidas.\n\nCompártelo con un pintor o contratista que todavía cotiza a mano.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "En pintura y mantenimiento, buena parte del tiempo de cotización se va en reunir datos: metros, superficie, manos y preparación. Un cotizador web los pide en orden, da un estimado con los precios del negocio y deja la visita solo para confirmar medidas.",
+    "threads": "Pintores y contratistas: ¿cuál es el dato que casi nunca les dan cuando les piden precio? Aquí apostamos por los metros.",
+    "tiktok": "Pintor: tu cliente pone los metros, ve un estimado y te llega todo a WhatsApp 🎨",
+    "youtube": "Cotizador para pintores: así pide su presupuesto un cliente, paso a paso."
+  },
+  "hashtags": "#Kotizo #PintoresMexico #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "Pintar una casa, cotizado solo",
+  "subtitulo": "Metros, manos y tipo de pintura; tú recibes la solicitud completa.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: una sola burbuja de WhatsApp enorme con la pregunta. Escenas 2-4: cotizador ficticio de un pintor con metros, manos y casillas; burbuja de solicitud completa, sin cifras. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "titular": "«¿Cuánto por pintar mi casa?»",
+      "subtitulo": "Sin metros, sin fotos, sin nada"
+    },
+    {
+      "titular": "El cliente pone sus metros",
+      "subtitulo": "Interior, exterior y número de manos"
+    },
+    {
+      "titular": "Marca lo que necesita",
+      "subtitulo": "Resanar, sellar, proteger muebles"
+    },
+    {
+      "titular": "Te llega completo a WhatsApp",
+      "subtitulo": "Con un estimado hecho con tus precios"
+    },
+    {
+      "titular": "Tú solo agendas la visita",
+      "subtitulo": "Quiero mi cotizador",
+      "final": true,
+      "cta": "Quiero mi cotizador"
+    }
+  ],
+  "estado": "listo"
+}

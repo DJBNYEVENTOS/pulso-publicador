@@ -1,0 +1,52 @@
+{
+  "id": "p20261223-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-23",
+  "hora": "19:30",
+  "formato": "Reel",
+  "gancho": "Boda en jardín. 60% de lluvia. ¿Quién decide y a qué hora?",
+  "texto": "Boda en jardín. 60% de lluvia. ¿Quién decide y a qué hora?\n\nEl plan B no es una carpa. Es una lista de decisiones que ya están tomadas:\n\n1. La hora límite para decidir el cambio.\n2. Quién lo autoriza (una sola persona, no la familia entera).\n3. Cómo queda el montaje bajo techo, ya dibujado.\n4. Quién avisa a cada proveedor y en qué orden.\n5. Qué costo extra tiene, firmado desde antes.\n\nAsí, cuando empieza a llover, la novia no se entera de un problema. Se entera de un plan.\n\nEn Varelia, el cronograma y los proveedores de cada boda viven en un mismo lugar.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "instagram": "Boda en jardín. 60% de lluvia. ¿Quién decide y a qué hora?\n\nEl plan B no es una carpa. Es una lista de decisiones que ya están tomadas:\n\n1. La hora límite para decidir el cambio.\n2. Quién lo autoriza (una sola persona, no la familia entera).\n3. Cómo queda el montaje bajo techo, ya dibujado.\n4. Quién avisa a cada proveedor y en qué orden.\n5. Qué costo extra tiene, firmado desde antes.\n\nAsí, cuando empieza a llover, la novia no se entera de un problema. Se entera de un plan.\n\nEn Varelia, el cronograma y los proveedores de cada boda viven en un mismo lugar.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "facebook": "Boda en jardín. 60% de lluvia. ¿Quién decide y a qué hora?\n\nEl plan B no es una carpa, es una lista de decisiones ya tomadas: la hora límite, quién autoriza, el montaje bajo techo ya dibujado, quién avisa a los proveedores y el costo extra firmado desde antes.\n\nMándaselo a otra planner que tenga boda en jardín.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Un buen plan B de lluvia es gestión de riesgos: hora límite de decisión, un solo responsable, montaje alterno definido, orden de avisos y costo aprobado por escrito. Lo que se decide con calma no se discute con prisa.",
+    "threads": "Planners: en una boda en jardín, ¿a qué hora toman la decisión de mover todo bajo techo? ¿Y quién tiene la última palabra?",
+    "tiktok": "Boda en jardín y va a llover: 5 decisiones que ya debes tener tomadas 🌧️",
+    "youtube": "Plan B de lluvia para bodas en jardín: 5 decisiones para wedding planners."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #BodaEnJardin #OrganizadoraDeBodas",
+  "titular": "Tu plan B de lluvia",
+  "subtitulo": "Cinco decisiones que se toman antes de ver la primera nube.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Escena 1: gotas finas sobre papel marfil. Escenas 2-5: número grande y fino, una decisión por pantalla. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "titular": "Boda en jardín. Va a llover.",
+      "subtitulo": "¿Quién decide y a qué hora?"
+    },
+    {
+      "titular": "Fija una hora límite",
+      "subtitulo": "Y una sola persona que autoriza"
+    },
+    {
+      "titular": "Dibuja el montaje bajo techo",
+      "subtitulo": "Antes, no ese día"
+    },
+    {
+      "titular": "Define quién avisa a quién",
+      "subtitulo": "Banquete, flores, música, foto"
+    },
+    {
+      "titular": "Firma el costo extra",
+      "subtitulo": "Desde el contrato, sin sorpresas"
+    },
+    {
+      "titular": "Que se entere de un plan",
+      "subtitulo": "Prueba 14 días gratis",
+      "final": true,
+      "cta": "Prueba 14 días gratis"
+    }
+  ],
+  "estado": "listo"
+}

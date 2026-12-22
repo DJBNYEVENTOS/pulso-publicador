@@ -1,0 +1,48 @@
+{
+  "id": "p20261222-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-22",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Pastel para 150: «¿y si es de 4 pisos?»",
+  "texto": "Pastel para 150: «¿y si es de 4 pisos?», «¿y con flores naturales?», «¿y en red velvet?».\n\nTres preguntas, tres respuestas a mano y la clienta todavía no aparta.\n\nCon un cotizador para pastelerías:\n🎂 Elige invitados, pisos, sabor y decoración.\n🎂 Ve el total con tus precios, al momento.\n🎂 Te llega el pedido a WhatsApp con fecha y detalles, listo para pedir el anticipo.\n\nTú sigues en el horno. Ella ya sabe cuánto es.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Pastel para 150: «¿y si es de 4 pisos?», «¿y con flores naturales?», «¿y en red velvet?».\n\nCon un cotizador para pastelerías, tu clienta elige invitados, pisos, sabor y decoración, ve el total con tus precios y te llega el pedido a WhatsApp con fecha y detalles, listo para pedir el anticipo. Tú sigues en el horno.\n\nCompártelo con alguien que todavía cotiza a mano.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Pastel para 150: «¿y si es de 4 pisos?», «¿y con flores naturales?», «¿y en red velvet?».\n\nTres preguntas, tres respuestas a mano y la clienta todavía no aparta.\n\nCon un cotizador para pastelerías:\n🎂 Elige invitados, pisos, sabor y decoración.\n🎂 Ve el total con tus precios, al momento.\n🎂 Te llega el pedido a WhatsApp con fecha y detalles, listo para pedir el anticipo.\n\nTú sigues en el horno. Ella ya sabe cuánto es.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "En pastelería de eventos, cada cotización depende de varias variables: invitados, pisos, sabor y decoración. Un cotizador web con la lista de precios del negocio resuelve esas combinaciones al instante y entrega un pedido completo, con fecha, listo para cobrar el anticipo.",
+    "threads": "Pasteleras y pasteleros: ¿cuántas veces les preguntan «¿y si es de un piso más?» antes de que alguien aparte? ¿Cuál es la pregunta que más se repite en su WhatsApp?",
+    "tiktok": "Pastelería: tu clienta elige pisos, sabor y decoración, ve el total y te llega el pedido a WhatsApp 🎂",
+    "youtube": "Cotizador para pastelerías: así arma su pastel de evento una clienta en 30 segundos."
+  },
+  "hashtags": "#Kotizo #Pastelerias #NegociosMorelia #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "Pastelería: tu clienta cotiza sola",
+  "subtitulo": "Elige pisos, sabor y decoración; te llega el pedido completo.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: burbujas de WhatsApp que se apilan con preguntas de pisos y sabores. Escenas 2-4: cotizador ficticio de una pastelería con selector de invitados, pisos, sabor y extras; total que cambia; burbuja de pedido con fecha. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "La tercera pregunta del mismo pedido",
+      "titular": "«¿Y si es de 4 pisos?»"
+    },
+    {
+      "subtitulo": "Con tus precios, sin escribirte",
+      "titular": "Elige invitados, pisos y sabor"
+    },
+    {
+      "subtitulo": "Cada extra suma al total al instante",
+      "titular": "Flores, toppers y entrega"
+    },
+    {
+      "subtitulo": "Con fecha y detalles, listo para el anticipo",
+      "titular": "Te llega el pedido a WhatsApp"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "Tú sigues en el horno"
+    }
+  ],
+  "estado": "listo"
+}
