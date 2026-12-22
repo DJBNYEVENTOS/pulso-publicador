@@ -1,0 +1,25 @@
+{
+  "id": "r1221-resenas",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "2975786476121617",
+      "url": "https://www.facebook.com/145245832842598/videos/2975786476121617",
+      "en": "2026-12-22T01:01:54.022Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18200028406402349",
+      "url": "https://www.instagram.com/reel/DhO07e1BrKt/",
+      "en": "2026-12-22T01:03:04.509Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7721927536925771828",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-22T01:03:11.733Z"
+    }
+  }
+}
