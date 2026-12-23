@@ -2,23 +2,23 @@
   "id": "r1221-resenas",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-22T19:31:42.503Z",
+  "actualizado": "2026-12-23T01:31:50.550Z",
   "duracion": 24,
   "instagram": {
-    "views": 54,
-    "reach": 24,
+    "views": 59,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3866,
-    "ig_reels_video_view_total_time": 104384
+    "ig_reels_avg_watch_time": 3794,
+    "ig_reels_video_view_total_time": 113849
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 16.1,
-    "interaccionInstagram": 4.17,
-    "vistas": 54
+    "vistoPromedioInstagram": 15.8,
+    "interaccionInstagram": 3.57,
+    "vistas": 59
   }
 }
