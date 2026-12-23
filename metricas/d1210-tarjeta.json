@@ -2,11 +2,11 @@
   "id": "d1210-tarjeta",
   "marca": "bny",
   "formato": "Carrusel",
-  "actualizado": "2026-12-23T08:16:46.114Z",
+  "actualizado": "2026-12-23T14:33:29.438Z",
   "duracion": null,
   "instagram": {
-    "views": 59,
-    "reach": 15,
+    "views": 60,
+    "reach": 16,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 13.33,
-    "vistas": 59
+    "interaccionInstagram": 12.5,
+    "vistas": 60
   }
 }
