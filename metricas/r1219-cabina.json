@@ -2,23 +2,23 @@
   "id": "r1219-cabina",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-23T09:02:11.394Z",
+  "actualizado": "2026-12-23T15:16:01.365Z",
   "duracion": 11.9,
   "instagram": {
-    "views": 156,
-    "reach": 131,
+    "views": 157,
+    "reach": 132,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3286,
-    "ig_reels_video_view_total_time": 430509
+    "ig_reels_avg_watch_time": 3280,
+    "ig_reels_video_view_total_time": 433015
   },
   "facebook": {},
   "derivados": {
     "vistoPromedioInstagram": 27.6,
     "interaccionInstagram": 0,
-    "vistas": 156
+    "vistas": 157
   }
 }
