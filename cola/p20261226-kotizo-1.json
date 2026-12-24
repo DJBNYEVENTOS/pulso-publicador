@@ -1,0 +1,48 @@
+{
+  "id": "p20261226-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-26",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "Copia esta respuesta para el próximo «¿cuánto cuesta?».",
+  "texto": "Copia esta respuesta para el próximo «¿cuánto cuesta?».\n\nLa próxima vez que te escriban solo «¿cuánto?», manda esto:\n\n«¡Hola! Con gusto te paso tu precio.\n1. ¿Para qué fecha lo necesitas?\n2. ¿Cuántas personas o piezas son?\n3. ¿En qué colonia o ciudad?\nCon eso te mando tu cotización hoy antes de las 6.»\n\n¿Por qué ayuda? Saludas, pides solo tres datos y das una hora. El cliente sabe qué sigue y tú dejas de adivinar.\n\nY si ya te cansaste de copiar y pegar, un cotizador hace esas preguntas por ti.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Copia esta respuesta para el próximo «¿cuánto cuesta?».\n\nManda esto: «¡Hola! Con gusto te paso tu precio. ¿Para qué fecha lo necesitas? ¿Cuántas personas o piezas son? ¿En qué colonia o ciudad? Con eso te mando tu cotización hoy antes de las 6.»\n\nTres datos y una hora de respuesta. Compártelo con alguien que vende por WhatsApp.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Copia esta respuesta para el próximo «¿cuánto cuesta?».\n\nLa próxima vez que te escriban solo «¿cuánto?», manda esto:\n\n«¡Hola! Con gusto te paso tu precio.\n1. ¿Para qué fecha lo necesitas?\n2. ¿Cuántas personas o piezas son?\n3. ¿En qué colonia o ciudad?\nCon eso te mando tu cotización hoy antes de las 6.»\n\n¿Por qué ayuda? Saludas, pides solo tres datos y das una hora. El cliente sabe qué sigue y tú dejas de adivinar.\n\nY si ya te cansaste de copiar y pegar, un cotizador hace esas preguntas por ti.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "Una buena primera respuesta a «¿cuánto cuesta?» tiene tres partes: un saludo, los tres datos mínimos para cotizar y una hora de entrega. Es un cambio pequeño que ordena la conversación desde el primer mensaje.",
+    "threads": "Cuando les escriben solo «¿cuánto?», ¿qué contestan? Nosotros: saludo, fecha, cantidad, lugar y a qué hora mandas el precio. ¿Qué le agregarían?",
+    "tiktok": "Copia esta respuesta para cuando te escriban solo «¿cuánto?» 📲 Guárdala",
+    "youtube": "Cómo contestar «¿cuánto cuesta?» por WhatsApp: plantilla lista para copiar."
+  },
+  "hashtags": "#Kotizo #VentasPorWhatsApp #TipsParaNegocios #NegociosMorelia #EmprendedoresMichoacan",
+  "titular": "Copia esta respuesta",
+  "subtitulo": "Cuatro líneas para contestar «¿cuánto cuesta?» sin perder la plática.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "tip",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: burbuja recibida con «¿cuánto?». Escenas 2-4: el mensaje de respuesta se escribe renglón por renglón. Diseñado para captura de pantalla. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Copia esta respuesta",
+      "titular": "¿Te escriben solo «¿cuánto?»?"
+    },
+    {
+      "subtitulo": "«¿Para cuándo lo necesitas?»",
+      "titular": "Saluda y pide la fecha"
+    },
+    {
+      "subtitulo": "«¿Cuántas personas? ¿En qué colonia?»",
+      "titular": "Pide cantidad y lugar"
+    },
+    {
+      "subtitulo": "«Hoy antes de las 6 te la mando»",
+      "titular": "Di a qué hora contestas"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "O deja que tu cotizador pregunte"
+    }
+  ],
+  "estado": "listo"
+}

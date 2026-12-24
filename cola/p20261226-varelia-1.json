@@ -1,0 +1,48 @@
+{
+  "id": "p20261226-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "«Es algo sencillo.» Son 250 invitados.",
+  "texto": "«Es algo sencillo.» Son 250 invitados.\n\nPequeño diccionario para planners:\n\n«Es algo sencillo.» → Son 250 invitados.\n«Mi prima nos ayuda ese día.» → Tu prima quiere bailar.\n«Solo es un cambio chiquito.» → Es el acomodo de las mesas. Completo.\n«Lo vemos sobre la marcha.» → Lo ves tú, a las 11 pm.\n\nLas escuchas, sonríes y lo resuelves. Eso también es oficio, y casi nadie lo ve.\n\nVarelia existe para que lo que te piden quede en un solo lugar y no en tu memoria.\n\n¿Cuál te falta en la lista?\nMándaselo a otra planner que lo va a entender sin explicación.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "«Es algo sencillo.» Son 250 invitados.\n\nPequeño diccionario para planners: «Mi prima nos ayuda ese día» (tu prima quiere bailar). «Solo es un cambio chiquito» (es el acomodo de las mesas, completo). «Lo vemos sobre la marcha» (lo ves tú, a las 11 pm).\n\n¿Cuál te falta en la lista? Mándaselo a una colega que lo va a entender sin explicación.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "«Es algo sencillo.» Son 250 invitados.\n\nPequeño diccionario para planners:\n\n«Es algo sencillo.» → Son 250 invitados.\n«Mi prima nos ayuda ese día.» → Tu prima quiere bailar.\n«Solo es un cambio chiquito.» → Es el acomodo de las mesas. Completo.\n«Lo vemos sobre la marcha.» → Lo ves tú, a las 11 pm.\n\nLas escuchas, sonríes y lo resuelves. Eso también es oficio, y casi nadie lo ve.\n\nVarelia existe para que lo que te piden quede en un solo lugar y no en tu memoria.\n\n¿Cuál te falta en la lista?\nMándaselo a otra planner que lo va a entender sin explicación.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "«Es algo sencillo» suele ser el inicio de un proyecto complejo. Parte del oficio de una wedding planner es traducir expectativas en alcance: número de invitados, responsables, cambios y fechas, por escrito y desde el inicio.",
+    "threads": "Planners, completen la frase: «Es algo sencillo, solo son…» Las leemos.",
+    "tiktok": "«Es algo sencillo.» Son 250 invitados 🤍 Mándaselo a otra planner",
+    "youtube": "Frases que toda wedding planner ha escuchado (y lo que significan)."
+  },
+  "hashtags": "#Varelia #WeddingPlanner #WeddingPlannerMexico #VidaDePlanner #OrganizadoraDeBodas",
+  "titular": "«Es algo sencillo»",
+  "subtitulo": "Frases que toda planner ha escuchado con una sonrisa.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "cita",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Composición de diccionario editorial: la frase en serif itálica grande y, tras una pausa, la traducción en pequeño y dorado. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Son 250 invitados",
+      "titular": "«Es algo sencillo»"
+    },
+    {
+      "subtitulo": "Tu prima quiere bailar",
+      "titular": "«Mi prima nos ayuda ese día»"
+    },
+    {
+      "subtitulo": "Es el acomodo completo de mesas",
+      "titular": "«Solo es un cambio chiquito»"
+    },
+    {
+      "subtitulo": "Lo ves tú, a las 11 pm",
+      "titular": "«Lo vemos sobre la marcha»"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Sonríes y lo resuelves"
+    }
+  ],
+  "estado": "listo"
+}
