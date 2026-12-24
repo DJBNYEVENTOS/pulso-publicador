@@ -1,0 +1,25 @@
+{
+  "id": "r1223-papa",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1524384822903960",
+      "url": "https://www.facebook.com/145245832842598/videos/1524384822903960",
+      "en": "2026-12-24T01:01:42.984Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18038399204674529",
+      "url": "https://www.instagram.com/reel/DhT-h-2BDXd/",
+      "en": "2026-12-24T01:03:06.374Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7722669188514580486",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-24T01:03:09.321Z"
+    }
+  }
+}
