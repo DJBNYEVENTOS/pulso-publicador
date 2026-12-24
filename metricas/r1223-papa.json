@@ -2,21 +2,23 @@
   "id": "r1223-papa",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-24T01:04:05.970Z",
+  "actualizado": "2026-12-24T07:17:34.681Z",
   "duracion": 18.2,
   "instagram": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 63,
+    "reach": 44,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4336,
+    "ig_reels_video_view_total_time": 190823
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "vistoPromedioInstagram": 23.8,
+    "interaccionInstagram": 2.27,
+    "vistas": 63
   }
 }
