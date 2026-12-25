@@ -1,0 +1,52 @@
+{
+  "id": "p20261227-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "La pareja ya se enamoró del jardín. Tú revisa esto antes de que firmen.",
+  "texto": "La pareja ya se enamoró del jardín. Tú revisa esto antes de que firmen.\n\nEllos ven la vista. Tú ves lo demás:\n\n1. Hora real de término y costo de la hora extra.\n2. Desde qué hora pueden entrar tus proveedores a montar.\n3. Carga eléctrica disponible y si hay planta de luz.\n4. Baños: cuántos y a qué distancia.\n5. Plan bajo techo para el mismo número de invitados.\n6. Estacionamiento y acceso para camiones y abuelos.\n\nPregúntalo en la visita y pídelo por escrito. Después de la firma, cada respuesta cuesta más.\n\nGuárdalo para tu próxima visita.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "La pareja ya se enamoró del jardín. Tú revisa esto antes de que firmen.\n\nEllos ven la vista. Tú ves lo demás: hora real de término, entrada de proveedores, carga eléctrica, baños, espacio bajo techo y accesos. Pregúntalo en la visita y pídelo por escrito.\n\nGuárdalo para tu próxima visita y mándaselo a otra planner.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "La pareja ya se enamoró del jardín. Tú revisa esto antes de que firmen.\n\nEllos ven la vista. Tú ves lo demás:\n\n1. Hora real de término y costo de la hora extra.\n2. Desde qué hora pueden entrar tus proveedores a montar.\n3. Carga eléctrica disponible y si hay planta de luz.\n4. Baños: cuántos y a qué distancia.\n5. Plan bajo techo para el mismo número de invitados.\n6. Estacionamiento y acceso para camiones y abuelos.\n\nPregúntalo en la visita y pídelo por escrito. Después de la firma, cada respuesta cuesta más.\n\nGuárdalo para tu próxima visita.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "La visita al lugar es una revisión técnica disfrazada de paseo: horarios, montaje, carga eléctrica, servicios, plan bajo techo y accesos. Documentarlo antes de la firma protege a la pareja y al estudio.",
+    "threads": "Planners: ¿qué es lo primero que revisan en una visita al lugar mientras la pareja toma fotos? Nosotros apostamos por la carga eléctrica.",
+    "tiktok": "6 cosas que revisas en el lugar antes de que la pareja firme ✨ Guárdalo",
+    "youtube": "Checklist de visita al lugar de la boda: 6 puntos para wedding planners."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerGuadalajara #ChecklistDeBoda #OrganizadoraDeBodas",
+  "titular": "Antes de firmar el lugar",
+  "subtitulo": "Seis cosas que revisas mientras ellos miran la vista.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Escena 1: arco fino de jardín en línea dorada. Escenas 2-5: casillas que se marcan una por una, como hoja de visita. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Tú revisa esto antes de firmar",
+      "titular": "La pareja se enamoró del jardín"
+    },
+    {
+      "subtitulo": "Montaje, término y hora extra",
+      "titular": "Horarios, por escrito"
+    },
+    {
+      "subtitulo": "Carga eléctrica, planta, distancia",
+      "titular": "Luz y baños"
+    },
+    {
+      "subtitulo": "Para el mismo número de invitados",
+      "titular": "Plan bajo techo"
+    },
+    {
+      "subtitulo": "Camiones, estacionamiento y abuelos",
+      "titular": "Accesos"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Pídelo antes de la firma"
+    }
+  ],
+  "estado": "listo"
+}
