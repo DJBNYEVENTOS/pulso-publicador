@@ -2,11 +2,11 @@
   "id": "d1224-navidad",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-25T06:31:33.529Z",
+  "actualizado": "2026-12-25T12:31:55.267Z",
   "duracion": null,
   "instagram": {
-    "views": 31,
-    "reach": 15,
+    "views": 36,
+    "reach": 17,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 13.33,
-    "vistas": 31
+    "interaccionInstagram": 11.76,
+    "vistas": 36
   }
 }
