@@ -2,11 +2,11 @@
   "id": "d1222-pista",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-26T02:16:28.312Z",
+  "actualizado": "2026-12-26T08:16:34.871Z",
   "duracion": null,
   "instagram": {
-    "views": 113,
-    "reach": 72,
+    "views": 114,
+    "reach": 73,
     "likes": 1,
     "comments": 0,
     "shares": 1,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 4.17,
-    "vistas": 113
+    "interaccionInstagram": 4.11,
+    "vistas": 114
   }
 }
