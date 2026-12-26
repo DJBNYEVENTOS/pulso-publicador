@@ -2,11 +2,11 @@
   "id": "d1218-efectos",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2026-12-26T17:01:44.200Z",
+  "actualizado": "2026-12-26T23:02:15.149Z",
   "duracion": null,
   "instagram": {
     "views": 82,
-    "reach": 42,
+    "reach": 44,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 2.38,
+    "interaccionInstagram": 2.27,
     "vistas": 82
   }
 }
