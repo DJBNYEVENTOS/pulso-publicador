@@ -1,0 +1,48 @@
+{
+  "id": "p20261228-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-28",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "«Ahorita te mando el precio.» Inocente palomita.",
+  "texto": "«Ahorita te mando el precio.» Inocente palomita.\n\nHoy es Día de los Inocentes y todos los que vendemos por WhatsApp hemos dicho alguna:\n\n1. «Ahorita te mando el precio.» (Son las 10 pm.)\n2. «Nada más hago cuentas y te digo.» (La libreta está en la camioneta.)\n3. «Se me fue tu mensaje.» (Había otros 30 arriba.)\n4. «Mañana a primera hora te lo paso.» (Mañana hay entrega.)\n\nNo es falta de ganas. Es que nadie puede cargar, entregar y cotizar al mismo tiempo.\n\nUn cotizador contesta con tus precios mientras tú trabajas.\n\n¿Cuál has dicho tú? Mándaselo a ese amigo que dice la 1 todos los días.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "«Ahorita te mando el precio.» Inocente palomita.\n\nTodos los que vendemos por WhatsApp hemos dicho alguna: «Nada más hago cuentas», «Se me fue tu mensaje», «Mañana a primera hora te lo paso». No es falta de ganas: nadie puede cargar, entregar y cotizar al mismo tiempo.\n\n¿Cuál has dicho tú? Etiqueta a ese amigo que dice «ahorita» todos los días.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "«Ahorita te mando el precio.» Inocente palomita.\n\nHoy es Día de los Inocentes y todos los que vendemos por WhatsApp hemos dicho alguna:\n\n1. «Ahorita te mando el precio.» (Son las 10 pm.)\n2. «Nada más hago cuentas y te digo.» (La libreta está en la camioneta.)\n3. «Se me fue tu mensaje.» (Había otros 30 arriba.)\n4. «Mañana a primera hora te lo paso.» (Mañana hay entrega.)\n\nNo es falta de ganas. Es que nadie puede cargar, entregar y cotizar al mismo tiempo.\n\nUn cotizador contesta con tus precios mientras tú trabajas.\n\n¿Cuál has dicho tú? Mándaselo a ese amigo que dice la 1 todos los días.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "«Ahorita te mando el precio» casi nunca es desinterés: es un dueño que entrega, cobra y cotiza a la vez. Automatizar la primera cotización libera a la persona más ocupada del negocio.",
+    "threads": "Día de los Inocentes, versión negocio: «Ahorita te mando el precio». ¿Cuál es la mentira piadosa que más le dicen a sus clientes?",
+    "tiktok": "«Ahorita te mando el precio.» Inocente palomita 🕊️ ¿Cuál has dicho tú?",
+    "youtube": "Las 4 mentiras piadosas al cotizar por WhatsApp (Día de los Inocentes)."
+  },
+  "hashtags": "#Kotizo #DiaDeLosInocentes #HumorDeNegocios #EmprendedoresMichoacan #VentasPorWhatsApp",
+  "titular": "«Ahorita te mando el precio»",
+  "subtitulo": "Las cuatro mentiras piadosas de quien cotiza a mano.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Ritmo de comedia seca: cada frase aparece como burbuja enviada y, un segundo después, la verdad en texto pequeño. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Son las 10 de la noche",
+      "titular": "«Ahorita te mando el precio»"
+    },
+    {
+      "subtitulo": "La libreta está en la camioneta",
+      "titular": "«Nada más hago cuentas»"
+    },
+    {
+      "subtitulo": "Había otros 30 arriba",
+      "titular": "«Se me fue tu mensaje»"
+    },
+    {
+      "subtitulo": "Mañana hay entrega",
+      "titular": "«Mañana a primera hora»"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "Mejor que tus clientes coticen solos"
+    }
+  ],
+  "estado": "listo"
+}

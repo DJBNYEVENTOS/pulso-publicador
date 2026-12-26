@@ -1,0 +1,52 @@
+{
+  "id": "p20261228-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-28",
+  "hora": "20:00",
+  "formato": "Reel",
+  "gancho": "El presupuesto cuadraba. Hasta que apareció lo que nadie anotó.",
+  "texto": "El presupuesto cuadraba. Hasta que apareció lo que nadie anotó.\n\nCinco renglones que casi siempre llegan tarde al presupuesto:\n\n1. Comida para proveedores el día de la boda.\n2. Horas extra: lugar, música, foto y meseros.\n3. Traslados y hospedaje del equipo que viene de fuera.\n4. Arreglos de último momento al vestido y al traje.\n5. Un fondo para imprevistos, con nombre propio.\n\nPonlos desde la primera versión. La pareja no se molesta por un número; se molesta por una sorpresa.\n\nEn Varelia cotizas y llevas los pagos de cada boda en un mismo lugar.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "El presupuesto cuadraba. Hasta que apareció lo que nadie anotó.\n\nCinco renglones que casi siempre llegan tarde: comida para proveedores, horas extra, traslados del equipo, arreglos de último momento y un fondo para imprevistos. Ponlos desde la primera versión.\n\nGuárdalo para tu próxima boda y mándaselo a otra planner.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "El presupuesto cuadraba. Hasta que apareció lo que nadie anotó.\n\nCinco renglones que casi siempre llegan tarde al presupuesto:\n\n1. Comida para proveedores el día de la boda.\n2. Horas extra: lugar, música, foto y meseros.\n3. Traslados y hospedaje del equipo que viene de fuera.\n4. Arreglos de último momento al vestido y al traje.\n5. Un fondo para imprevistos, con nombre propio.\n\nPonlos desde la primera versión. La pareja no se molesta por un número; se molesta por una sorpresa.\n\nEn Varelia cotizas y llevas los pagos de cada boda en un mismo lugar.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Los presupuestos de boda suelen desviarse por renglones que no se anotaron al inicio: alimentación de proveedores, horas extra, traslados, ajustes de último momento e imprevistos. Incluirlos desde la primera versión cuida la confianza.",
+    "threads": "Planners: ¿cuál es el gasto que las parejas nunca ven venir? Empezamos: la comida de los proveedores.",
+    "tiktok": "5 gastos de boda que nadie anota (y tú sí) ✨ Guárdalo",
+    "youtube": "Presupuesto de boda: 5 gastos olvidados que toda wedding planner debe incluir."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #PresupuestoDeBoda #WeddingPlannerMorelia #OrganizadoraDeBodas",
+  "titular": "Lo que nadie anota",
+  "subtitulo": "Cinco gastos de boda que conviene poner en la primera versión.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos; nada saturado. Hoja de presupuesto editorial a la que se le agregan renglones en dorado, sin cifras. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Hasta que apareció lo que nadie anotó",
+      "titular": "El presupuesto cuadraba"
+    },
+    {
+      "subtitulo": "Ellos también cenan ese día",
+      "titular": "Comida para proveedores"
+    },
+    {
+      "subtitulo": "Lugar, música, foto, meseros",
+      "titular": "Horas extra y traslados"
+    },
+    {
+      "subtitulo": "Vestido, traje, detalles",
+      "titular": "Arreglos de último momento"
+    },
+    {
+      "subtitulo": "Con su propio renglón",
+      "titular": "Un fondo para imprevistos"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Mejor un número que una sorpresa"
+    }
+  ],
+  "estado": "listo"
+}
