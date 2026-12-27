@@ -1,0 +1,48 @@
+{
+  "id": "p20261229-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-29",
+  "hora": "21:00",
+  "formato": "Reel",
+  "gancho": "Abre tu WhatsApp y busca la palabra «cuánto».",
+  "texto": "Abre tu WhatsApp y busca la palabra «cuánto».\n\nHaz la prueba con los mensajes de diciembre:\n\n1️⃣ Cuenta cuántas personas te pidieron precio.\n2️⃣ Marca las que esperaron tu respuesta hasta la noche.\n3️⃣ Marca las que ya no te contestaron.\n\nEsa tercera lista es la que duele. No siempre fue tu precio: a veces solo querían saberlo en ese momento, y tú estabas cargando sillas, sirviendo o entregando.\n\nEscríbeles hoy: «Hola, ¿todavía lo necesitas? Con gusto te paso tu precio».\n\nY para enero, deja que tu cotizador conteste ese primer «cuánto» por ti.\n\nGuárdalo y haz la prueba hoy.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Abre tu WhatsApp y busca la palabra «cuánto».\n\nCuenta cuántas personas te pidieron precio en diciembre, cuántas esperaron hasta la noche y cuántas ya no te contestaron. A esas últimas escríbeles hoy: «Hola, ¿todavía lo necesitas? Con gusto te paso tu precio».\n\nCompártelo con alguien que vende por WhatsApp y pregúntale cuántos le salieron.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Abre tu WhatsApp y busca la palabra «cuánto».\n\nHaz la prueba con los mensajes de diciembre:\n\n1️⃣ Cuenta cuántas personas te pidieron precio.\n2️⃣ Marca las que esperaron tu respuesta hasta la noche.\n3️⃣ Marca las que ya no te contestaron.\n\nEsa tercera lista es la que duele. No siempre fue tu precio: a veces solo querían saberlo en ese momento, y tú estabas cargando sillas, sirviendo o entregando.\n\nEscríbeles hoy: «Hola, ¿todavía lo necesitas? Con gusto te paso tu precio».\n\nY para enero, deja que tu cotizador conteste ese primer «cuánto» por ti.\n\nGuárdalo y haz la prueba hoy.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "Un ejercicio de cierre de año para quien vende por WhatsApp: buscar la palabra «cuánto» y contar cuántas solicitudes de precio llegaron en diciembre, cuántas esperaron horas y cuántas se quedaron sin seguimiento. Es un diagnóstico sencillo del proceso de cotización, y la última lista es un buen punto de partida para enero.",
+    "threads": "Prueba rápida: abre tu WhatsApp, busca la palabra «cuánto» y cuenta los mensajes de diciembre. ¿Cuántos te salieron y cuántos se quedaron sin respuesta?",
+    "tiktok": "Busca «cuánto» en tu WhatsApp y cuenta los mensajes de diciembre. ¿Cuántos te salieron? 👀",
+    "youtube": "Cotizar por WhatsApp: la prueba de un minuto para saber cuántos clientes te pidieron precio."
+  },
+  "hashtags": "#Kotizo #VentasPorWhatsApp #RentaDeMobiliario #NegociosMorelia #EmprendedoresMichoacan",
+  "titular": "Busca «cuánto» en tu WhatsApp",
+  "subtitulo": "Cuenta los precios que te pidieron en diciembre y los que quedaron pendientes.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: barra de búsqueda donde se escribe «cuánto». Escena 2: burbujas de mensaje que se acumulan, sin nombres ni cifras. Escenas 3-4: burbujas que se apagan una a una. Final: cta y URL. Sin fotos reales ni chats reales.",
+  "escenas": [
+    {
+      "subtitulo": "Haz la prueba con diciembre",
+      "titular": "Abre tu WhatsApp y busca «cuánto»"
+    },
+    {
+      "subtitulo": "Uno por uno, sin adivinar",
+      "titular": "Cuenta quién te pidió precio"
+    },
+    {
+      "subtitulo": "Tú estabas trabajando",
+      "titular": "¿Cuántos esperaron hasta la noche?"
+    },
+    {
+      "subtitulo": "Escríbeles hoy: «¿todavía lo necesitas?»",
+      "titular": "¿Cuántos ya no te contestaron?"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "En enero, que cotice tu cotizador"
+    }
+  ],
+  "estado": "listo"
+}
