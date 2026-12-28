@@ -1,0 +1,52 @@
+{
+  "id": "p20261230-varelia-1",
+  "marca": "varelia",
+  "fecha": "2026-12-30",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Antes de llenar tu 2027, bloquea estos días.",
+  "texto": "Antes de llenar tu 2027, bloquea estos días.\n\nTu calendario ya tiene las fechas de tus parejas. ¿Y las tuyas?\n\nHoy, con un café, aparta:\n\n1. El domingo después de cada boda. Completo.\n2. Un fin de semana libre al mes en temporada alta.\n3. Una mañana fija a la semana para pagos y contratos.\n4. Tus vacaciones, antes de que alguien pida esa fecha.\n5. El cumpleaños que este año te perdiste.\n\nLuego decide cuántas bodas caben. En ese orden.\n\nUna planner descansada también es parte del servicio.\n\nGuárdalo y hazlo antes de contestar en enero.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "Tu calendario 2027 ya tiene las fechas de tus parejas. ¿Y las tuyas?\n\nAntes de contestar en enero, aparta el domingo después de cada boda, un fin de semana libre al mes, una mañana fija para pagos y contratos, y tus vacaciones. Luego decide cuántas bodas caben. En ese orden.\n\nMándaselo a otra planner que este año no descansó.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "Antes de llenar tu 2027, bloquea estos días.\n\nTu calendario ya tiene las fechas de tus parejas. ¿Y las tuyas?\n\nHoy, con un café, aparta:\n\n1. El domingo después de cada boda. Completo.\n2. Un fin de semana libre al mes en temporada alta.\n3. Una mañana fija a la semana para pagos y contratos.\n4. Tus vacaciones, antes de que alguien pida esa fecha.\n5. El cumpleaños que este año te perdiste.\n\nLuego decide cuántas bodas caben. En ese orden.\n\nUna planner descansada también es parte del servicio.\n\nGuárdalo y hazlo antes de contestar en enero.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Un estudio de bodas suele planear su año a partir de las fechas de sus clientes. Conviene hacerlo al revés: reservar primero el descanso, la administración y las vacaciones, y definir después cuántos eventos caben. La capacidad también se diseña.",
+    "threads": "Planners: ¿ya apartaron sus propias fechas de 2027 o solo las de sus parejas? ¿Cuál es el día que este año no van a ceder?",
+    "tiktok": "Planner: antes de llenar tu 2027, bloquea estos días para ti 🤍 Mándaselo a otra planner",
+    "youtube": "Calendario 2027 para wedding planners: los días que debes bloquear primero."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #OrganizadoraDeBodas #EstudioDeBodas",
+  "titular": "Primero, tus fechas",
+  "subtitulo": "Los días que apartas para ti antes de llenar 2027.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos en dorado; nada saturado. Escena 1: titular solo sobre marfil. Escenas 2-5: hoja de calendario minimalista con un día marcado en cada una. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Bloquea estos días para ti",
+      "titular": "Antes de llenar tu 2027"
+    },
+    {
+      "subtitulo": "Completo",
+      "titular": "El domingo después de cada boda"
+    },
+    {
+      "subtitulo": "También en temporada alta",
+      "titular": "Un fin de semana libre al mes"
+    },
+    {
+      "subtitulo": "Para pagos y contratos",
+      "titular": "Una mañana fija a la semana"
+    },
+    {
+      "subtitulo": "Antes de que alguien pida esa fecha",
+      "titular": "Tus vacaciones"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Luego decide cuántas bodas caben"
+    }
+  ],
+  "estado": "listo"
+}

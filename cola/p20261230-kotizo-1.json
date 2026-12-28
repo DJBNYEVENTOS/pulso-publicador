@@ -1,0 +1,48 @@
+{
+  "id": "p20261230-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2026-12-30",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "«¿Me aparta una rosca?» Y no te dicen ni el tamaño.",
+  "texto": "«¿Me aparta una rosca?» Y no te dicen el tamaño, ni el día, ni el nombre.\n\nFaltan pocos días para Reyes. Tú tienes las manos en la masa y el celular no deja de vibrar.\n\nPreguntas el tamaño. Luego si la quieren rellena. Luego a qué hora pasan. Y apuntas todo en una hoja que ya tiene harina.\n\nCon un cotizador para tu panadería:\n🥖 El cliente elige tamaño y relleno.\n🥖 Pone el día y la hora en que la recoge.\n🥖 Ve el total con tus precios y el pedido te llega completo a WhatsApp.\n\nTú confirmas y sigues horneando.\n\nGuárdalo antes de que empiecen los pedidos.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "«¿Me aparta una rosca?» Y no te dicen el tamaño, ni el día, ni el nombre.\n\nCon un cotizador para tu panadería, el cliente elige tamaño, relleno y hora de entrega, ve el total con tus precios y el pedido te llega completo a WhatsApp. Tú confirmas y sigues horneando.\n\nCompártelo con esa panadería que cada Reyes no se da abasto.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "«¿Me aparta una rosca?» Y no te dicen el tamaño, ni el día, ni el nombre.\n\nFaltan pocos días para Reyes. Tú tienes las manos en la masa y el celular no deja de vibrar.\n\nPreguntas el tamaño. Luego si la quieren rellena. Luego a qué hora pasan. Y apuntas todo en una hoja que ya tiene harina.\n\nCon un cotizador para tu panadería:\n🥖 El cliente elige tamaño y relleno.\n🥖 Pone el día y la hora en que la recoge.\n🥖 Ve el total con tus precios y el pedido te llega completo a WhatsApp.\n\nTú confirmas y sigues horneando.\n\nGuárdalo antes de que empiecen los pedidos.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "En temporada de Reyes, una panadería recibe muchos pedidos incompletos: falta el tamaño, el relleno o la hora de entrega. Un cotizador web pide esos datos en orden y con los precios del negocio, para que el equipo dedique su tiempo a producir y no a perseguir detalles.",
+    "threads": "Panaderos y pasteleros: cuando les piden una rosca por mensaje, ¿qué dato falta siempre? Aquí apostamos por la hora en que pasan por ella.",
+    "tiktok": "«¿Me aparta una rosca?» Que el pedido llegue completo a tu WhatsApp 🥖 Mándaselo a tu panadero",
+    "youtube": "Pedidos de Rosca de Reyes por WhatsApp: cómo recibirlos completos en tu panadería."
+  },
+  "hashtags": "#Kotizo #RoscaDeReyes #Panaderias #NegociosMorelia #EmprendedoresMichoacan",
+  "titular": "«¿Me aparta una rosca?»",
+  "subtitulo": "Tamaño, relleno y hora de entrega, completos en tu WhatsApp.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: una sola burbuja de WhatsApp enorme. Escenas 2-4: burbujas que se acumulan y luego un pedido ordenado con tamaño, relleno y hora, sin cifras. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Sin tamaño, sin día, sin nombre",
+      "titular": "«¿Me aparta una rosca?»"
+    },
+    {
+      "subtitulo": "Y el celular que no deja de vibrar",
+      "titular": "Tú, con las manos en la masa"
+    },
+    {
+      "subtitulo": "Ve el total con tus precios",
+      "titular": "Tu cliente elige tamaño y relleno"
+    },
+    {
+      "subtitulo": "El pedido llega completo a WhatsApp",
+      "titular": "Pone día y hora"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "Tú confirmas y sigues horneando"
+    }
+  ],
+  "estado": "listo"
+}
