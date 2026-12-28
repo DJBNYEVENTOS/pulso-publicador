@@ -2,23 +2,23 @@
   "id": "p20261226-varelia-1",
   "marca": "varelia",
   "formato": "Reel",
-  "actualizado": "2026-12-27T19:16:50.466Z",
+  "actualizado": "2026-12-28T01:33:22.883Z",
   "duracion": 14.4,
   "instagram": {
-    "views": 3,
-    "reach": 3,
+    "views": 8,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 695,
-    "ig_reels_video_view_total_time": 2085
+    "ig_reels_avg_watch_time": 2144,
+    "ig_reels_video_view_total_time": 10720
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 4.8,
+    "vistoPromedioInstagram": 14.9,
     "interaccionInstagram": 0,
-    "vistas": 3
+    "vistas": 8
   }
 }

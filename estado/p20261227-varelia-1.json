@@ -1,0 +1,25 @@
+{
+  "id": "p20261227-varelia-1",
+  "marca": "varelia",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1843899446881483",
+      "url": "https://www.facebook.com/1428539057002041/videos/1843899446881483",
+      "en": "2026-12-28T01:31:54.111Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "17925695475243595",
+      "url": "https://www.instagram.com/reel/DheVD0AB-zX/",
+      "en": "2026-12-28T01:32:22.124Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7724161569004750849",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-28T01:32:24.300Z"
+    }
+  }
+}

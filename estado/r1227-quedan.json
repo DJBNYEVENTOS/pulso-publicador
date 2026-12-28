@@ -1,0 +1,25 @@
+{
+  "id": "r1227-quedan",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1513836640887990",
+      "url": "https://www.facebook.com/145245832842598/videos/1513836640887990",
+      "en": "2026-12-28T01:32:28.325Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18037203641913307",
+      "url": "https://www.instagram.com/reel/DheVJ_xB4PD/",
+      "en": "2026-12-28T01:33:16.855Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7724161697963051014",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-28T01:33:22.782Z"
+    }
+  }
+}
