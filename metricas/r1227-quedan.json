@@ -2,23 +2,23 @@
   "id": "r1227-quedan",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2026-12-29T14:32:22.516Z",
+  "actualizado": "2026-12-29T20:33:28.878Z",
   "duracion": 17.6,
   "instagram": {
-    "views": 192,
-    "reach": 150,
+    "views": 194,
+    "reach": 151,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4049,
-    "ig_reels_video_view_total_time": 615531
+    "ig_reels_avg_watch_time": 4032,
+    "ig_reels_video_view_total_time": 620988
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 23,
-    "interaccionInstagram": 0.67,
-    "vistas": 192
+    "vistoPromedioInstagram": 22.9,
+    "interaccionInstagram": 0.66,
+    "vistas": 194
   }
 }
