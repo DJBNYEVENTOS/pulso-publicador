@@ -1,0 +1,19 @@
+{
+  "id": "p20270101-reyes-2",
+  "marca": "invitaciones",
+  "fecha": "2027-01-01",
+  "hora": "12:00",
+  "formato": "Post",
+  "titular": "Misión Reyes Magos",
+  "gancho": "¿Ya sabes qué les va a pedir tu hijo a los Reyes?",
+  "texto": "Faltan 5 días para los Reyes. 👑\n\n¿Ya sabes qué les va a pedir tu hijo a los Reyes? 👑 Él no te lo dice… pero a los Reyes Magos sí.\n\nMisión Reyes Magos es una tarjeta mágica que tu hijo juega en tu celular hasta el 5 de enero. Melchor, Gaspar y Baltasar lo saludan por su nombre, cada día se abre un juego nuevo, escribe y decora su carta (tú la lees en secreto), cumple retos en casa y gana su aguinaldo de dulces.\n\n✅ ¡Todavía estás a tiempo! Si empieza hoy, se pone al corriente.\n✅ Sin apps y sin datos de tu hijo.\n🎁 $99 por niño, IVA incluido.\n\nCómprala aquí: invitacionesbny.netlify.app/reyes\nO escribe REYES al WhatsApp 786 162 8600.\nPruébala gratis: invitacionesbny.netlify.app/m/demoreyes",
+  "hashtags": "#MisionReyesMagos #ReyesMagos #DiaDeReyes #CdHidalgo #Zitacuaro #Maravatio #InvitacionesBNY",
+  "cta": "Escribe REYES",
+  "imagenFija": "biblioteca/invitaciones/reyes/reyes-post.jpg",
+  "redes": [
+    "facebook",
+    "instagram"
+  ],
+  "estado": "listo",
+  "pilar": "Venta Misión Reyes (no en cuentas de BNY Eventos)"
+}
