@@ -1,0 +1,37 @@
+{
+  "id": "r20261231-varelia-precio",
+  "marca": "varelia",
+  "fecha": "2026-12-31",
+  "hora": "16:30",
+  "formato": "Reel",
+  "plantilla": "impacto",
+  "titular": "Último día de los precios 2026",
+  "subtitulo": "Varelia para wedding planners",
+  "cta": "Prueba 14 días gratis",
+  "escenas": [
+    {
+      "titular": "Último día de los precios 2026",
+      "subtitulo": "Varelia para wedding planners"
+    },
+    {
+      "titular": "Esencial $590 · Profesional $1,190",
+      "subtitulo": "Estudio $2,390 al mes, más IVA"
+    },
+    {
+      "titular": "A medianoche cambian las tarifas",
+      "subtitulo": "Entra hoy y conservas tu precio"
+    },
+    {
+      "titular": "El centro de operación de tu estudio",
+      "subtitulo": "14 días gratis, sin tarjeta",
+      "cta": "Prueba 14 días gratis",
+      "final": true
+    }
+  ],
+  "texto": "Último día de los precios 2026 de Varelia.\n\nEsencial $590, Profesional $1,190 y Estudio $2,390 al mes, más IVA. A medianoche cambian las tarifas: si entras hoy, conservas tu precio.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "tiktok": "Wedding planners: último día de los precios 2026 de Varelia. Entra hoy y conservas tu precio 👉 varelia.netlify.app"
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #OrganizadoraDeBodas #PlaneacionDeBodas #WeddingPlanner",
+  "estado": "listo"
+}

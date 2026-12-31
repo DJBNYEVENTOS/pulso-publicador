@@ -1,0 +1,34 @@
+{
+  "id": "r20261231-kotizo-precio",
+  "marca": "kotizo",
+  "fecha": "2026-12-31",
+  "hora": "14:30",
+  "formato": "Reel",
+  "plantilla": "impacto",
+  "titular": "Hoy es el último día",
+  "subtitulo": "de los precios 2026 de Kotizo",
+  "cta": "Quiero mi cotizador",
+  "escenas": [
+    {
+      "titular": "Hoy es el último día",
+      "subtitulo": "de los precios 2026 de Kotizo"
+    },
+    {
+      "titular": "A medianoche cambian las tarifas",
+      "subtitulo": "Express, Pro y Centro de Operación"
+    },
+    {
+      "titular": "Contrata hoy y te respetamos el precio",
+      "subtitulo": "Lo instalamos en enero"
+    },
+    {
+      "titular": "Tus clientes cotizan solos",
+      "subtitulo": "Y la cotización te llega completa a WhatsApp",
+      "cta": "Quiero mi cotizador",
+      "final": true
+    }
+  ],
+  "texto": "Hoy es el último día de los precios 2026 de Kotizo.\n\nA medianoche cambian las tarifas de todos los planes. Si contratas hoy tu cotizador, te respetamos el precio aunque lo instalemos en enero.\n\nTus clientes cotizan solos y la cotización te llega completa a WhatsApp.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app",
+  "hashtags": "#Kotizo #CotizadorWeb #Emprendedores #NegociosMorelia #EmprendedoresMichoacan",
+  "estado": "listo"
+}
