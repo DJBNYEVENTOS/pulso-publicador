@@ -1,0 +1,25 @@
+{
+  "id": "r20261231-varelia-precio",
+  "marca": "varelia",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1172771365332065",
+      "url": "https://www.facebook.com/1428539057002041/videos/1172771365332065",
+      "en": "2026-12-31T22:31:38.224Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "17887291938631451",
+      "url": "https://www.instagram.com/reel/DhoTm3xNM2L/",
+      "en": "2026-12-31T22:32:10.308Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7725599469244336129",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-31T22:32:14.894Z"
+    }
+  }
+}
