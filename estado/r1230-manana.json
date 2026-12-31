@@ -1,0 +1,25 @@
+{
+  "id": "r1230-manana",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1876163756753955",
+      "url": "https://www.facebook.com/145245832842598/videos/1876163756753955",
+      "en": "2026-12-31T01:02:58.656Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18123510914046047",
+      "url": "https://www.instagram.com/reel/DhmAIhkMpRb/",
+      "en": "2026-12-31T01:03:22.971Z"
+    },
+    "tiktok": {
+      "ok": true,
+      "id": "v_inbox_file~v2.7725267427298117638",
+      "url": "",
+      "nota": "En tu bandeja de TikTok: abre la app y toca Publicar. El texto está en Pulso.",
+      "en": "2026-12-31T01:03:26.257Z"
+    }
+  }
+}
