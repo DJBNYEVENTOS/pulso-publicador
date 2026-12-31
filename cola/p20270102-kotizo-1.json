@@ -1,0 +1,52 @@
+{
+  "id": "p20270102-kotizo-1",
+  "marca": "kotizo",
+  "fecha": "2027-01-02",
+  "hora": "20:30",
+  "formato": "Reel",
+  "gancho": "Rentaste 100 sillas. Regresaron 88.",
+  "texto": "Rentaste 100 sillas. Regresaron 88.\n\nEs sábado, ya quieres irte a tu casa y estás contando sillas en la batea. El cliente te dice: «Así me las entregaron».\n\nEl problema no empezó hoy. Empezó en la cotización, cuando mandaste el puro precio.\n\nAntes de que te digan que sí, deja por escrito:\n\n1. Cuántas piezas entregas, y que se cuentan con alguien presente.\n2. Qué día y a qué hora las recoges.\n3. Cuánto cuesta reponer cada pieza perdida o rota.\n4. Si pides depósito, y cuándo lo regresas.\n5. Quién firma de recibido.\n\nDicho antes, es un acuerdo. Dicho después, es un pleito.\n\nCon un cotizador, tu cliente pide sus piezas con tus precios y la lista te llega completa a WhatsApp.\n\nGuárdalo para tu próxima renta.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "textos": {
+    "facebook": "Rentaste 100 sillas. Regresaron 88. Y el cliente te dice: «Así me las entregaron».\n\nAntes de que te digan que sí, deja por escrito cuántas piezas entregas, cuándo las recoges, cuánto cuesta reponer una perdida, si pides depósito y quién firma de recibido. Dicho antes, es un acuerdo. Dicho después, es un pleito.\n\nMándaselo a ese amigo que renta sillas y mesas.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "instagram": "Rentaste 100 sillas. Regresaron 88.\n\nEs sábado, ya quieres irte a tu casa y estás contando sillas en la batea. El cliente te dice: «Así me las entregaron».\n\nEl problema no empezó hoy. Empezó en la cotización, cuando mandaste el puro precio.\n\nAntes de que te digan que sí, deja por escrito:\n\n1. Cuántas piezas entregas, y que se cuentan con alguien presente.\n2. Qué día y a qué hora las recoges.\n3. Cuánto cuesta reponer cada pieza perdida o rota.\n4. Si pides depósito, y cuándo lo regresas.\n5. Quién firma de recibido.\n\nDicho antes, es un acuerdo. Dicho después, es un pleito.\n\nCon un cotizador, tu cliente pide sus piezas con tus precios y la lista te llega completa a WhatsApp.\n\nGuárdalo para tu próxima renta.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+    "linkedin": "En la renta de mobiliario, muchas diferencias con el cliente nacen de una cotización que solo decía el precio. Piezas entregadas, hora de recolección, costo de reposición, depósito y firma de recibido: cinco datos que conviene acordar antes de confirmar.",
+    "threads": "Si rentas mobiliario: ¿qué haces cuando entregas 100 sillas y regresan 88? ¿Lo cobras, lo descuentas del depósito o lo dejas pasar? Los leo.",
+    "tiktok": "Rentaste 100 sillas y regresaron 88. 5 cosas que debes dejar por escrito antes de rentar 🪑 Guárdalo",
+    "youtube": "Renta de sillas y mesas: 5 cosas que debes poner en tu cotización."
+  },
+  "hashtags": "#Kotizo #RentaDeMobiliario #RentaDeSillas #NegociosMorelia #EmprendedoresMichoacan",
+  "titular": "Rentaste 100. Regresaron 88.",
+  "subtitulo": "Lo que tu cotización debe decir antes de entregar una silla.",
+  "cta": "Quiero mi cotizador",
+  "plantilla": "impacto",
+  "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: el número 100 cambia a 88. Escenas 2-4: lista que se palomea renglón por renglón. Escena 5: las dos frases en contraste. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "«Así me las entregaron»",
+      "titular": "Rentaste 100 sillas. Regresaron 88."
+    },
+    {
+      "subtitulo": "Con alguien presente y firma de recibido",
+      "titular": "Cuenta las piezas al entregar"
+    },
+    {
+      "subtitulo": "Por escrito, desde la cotización",
+      "titular": "Pon día y hora de recolección"
+    },
+    {
+      "subtitulo": "Y si pides depósito",
+      "titular": "Avisa cuánto cuesta reponer una"
+    },
+    {
+      "subtitulo": "Dicho después, es un pleito",
+      "titular": "Dicho antes, es un acuerdo"
+    },
+    {
+      "cta": "Quiero mi cotizador",
+      "final": true,
+      "subtitulo": "Quiero mi cotizador",
+      "titular": "Empieza por una cotización completa"
+    }
+  ],
+  "estado": "listo"
+}

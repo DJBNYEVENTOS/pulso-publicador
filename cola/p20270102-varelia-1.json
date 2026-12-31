@@ -1,0 +1,52 @@
+{
+  "id": "p20270102-varelia-1",
+  "marca": "varelia",
+  "fecha": "2027-01-02",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "«Nos comprometimos en Navidad. ¿Cuánto cobras?»",
+  "texto": "«Nos comprometimos en Navidad. ¿Cuánto cobras?»\n\nVa a llegar en estos días, quizá mientras desayunas. Y lo que contestes primero dice cómo trabajas.\n\nAntes de mandar un PDF con precios, copia esto:\n\n«¡Muchas felicidades a los dos! Qué alegría que me escriban. Para darles una propuesta a su medida, cuéntenme: ¿ya tienen fecha o temporada?, ¿en qué ciudad se imaginan la boda?, ¿cuántos invitados, más o menos? Con eso les propongo una llamada de 20 minutos esta semana.»\n\nPor qué funciona:\n\n1. Primero felicitas. Están viviendo algo enorme.\n2. Haces tres preguntas, no quince.\n3. Propones el siguiente paso, con duración y fecha.\n\nEl precio llega después, cuando ya saben con quién hablan.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "«Nos comprometimos en Navidad. ¿Cuánto cobras?»\n\nAntes de mandar un PDF con precios, felicítalos, haz solo tres preguntas (fecha, ciudad e invitados) y propón una llamada de 20 minutos esta semana. El precio llega después, cuando ya saben con quién hablan.\n\nMándaselo a otra planner que en enero no se da abasto con los mensajes.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "«Nos comprometimos en Navidad. ¿Cuánto cobras?»\n\nVa a llegar en estos días, quizá mientras desayunas. Y lo que contestes primero dice cómo trabajas.\n\nAntes de mandar un PDF con precios, copia esto:\n\n«¡Muchas felicidades a los dos! Qué alegría que me escriban. Para darles una propuesta a su medida, cuéntenme: ¿ya tienen fecha o temporada?, ¿en qué ciudad se imaginan la boda?, ¿cuántos invitados, más o menos? Con eso les propongo una llamada de 20 minutos esta semana.»\n\nPor qué funciona:\n\n1. Primero felicitas. Están viviendo algo enorme.\n2. Haces tres preguntas, no quince.\n3. Propones el siguiente paso, con duración y fecha.\n\nEl precio llega después, cuando ya saben con quién hablan.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que lo necesite.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "La primera respuesta a una pareja recién comprometida define el tono de la relación. Felicitar, hacer tres preguntas y proponer una llamada breve comunica más oficio que un PDF con precios enviado de inmediato.",
+    "threads": "Planners: cuando una pareja les escribe solo «¿cuánto cobras?», ¿mandan precio o primero preguntan? ¿Qué contestan ustedes?",
+    "tiktok": "«Nos comprometimos. ¿Cuánto cobras?» Planner: felicita, haz 3 preguntas y propón una llamada 🤍 Guárdalo",
+    "youtube": "Qué contestar cuando una pareja pregunta «¿cuánto cobras?»: guía para wedding planners."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #WeddingPlannerGuadalajara #OrganizadoraDeBodas",
+  "titular": "«¿Cuánto cobras?»",
+  "subtitulo": "La primera respuesta para una pareja recién comprometida.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "cita",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos en dorado; nada saturado. Escena 1: la frase de la pareja entre comillas, sola. Escenas 2-5: una línea por escena con un filete dorado. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "No mandes el PDF todavía",
+      "titular": "«Nos comprometimos. ¿Cuánto cobras?»"
+    },
+    {
+      "subtitulo": "Están viviendo algo enorme",
+      "titular": "Primero, felicítalos"
+    },
+    {
+      "subtitulo": "Fecha, ciudad e invitados",
+      "titular": "Haz solo tres preguntas"
+    },
+    {
+      "subtitulo": "Esta semana, con día y hora",
+      "titular": "Propón una llamada de 20 minutos"
+    },
+    {
+      "subtitulo": "Cuando ya saben con quién hablan",
+      "titular": "El precio llega después"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Guárdalo para tu próxima boda"
+    }
+  ],
+  "estado": "listo"
+}
