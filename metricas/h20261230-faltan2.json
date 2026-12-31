@@ -1,17 +1,18 @@
 {
   "id": "h20261230-faltan2",
   "marca": "bny",
-  "formato": "Historia",
-  "actualizado": "2026-12-30T23:50:19.485Z",
+  "formato": null,
+  "actualizado": "2026-12-31T06:02:12.856Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 52,
+    "reach": 43,
     "shares": 0,
     "total_interactions": 0
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 0,
+    "vistas": 52
   }
 }
