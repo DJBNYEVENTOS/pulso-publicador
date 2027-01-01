@@ -2,16 +2,17 @@
   "id": "h20261231-inv-precio",
   "marca": "invitaciones",
   "formato": "Historia",
-  "actualizado": "2027-01-01T00:33:16.873Z",
+  "actualizado": "2027-01-01T06:47:27.284Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 26,
+    "reach": 21,
     "shares": 0,
-    "total_interactions": 0
+    "total_interactions": 2
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 9.52,
+    "vistas": 26
   }
 }
