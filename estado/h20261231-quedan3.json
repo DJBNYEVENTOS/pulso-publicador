@@ -1,0 +1,24 @@
+{
+  "id": "h20261231-quedan3",
+  "marca": "bny",
+  "redes": {
+    "facebook": {
+      "ok": true,
+      "id": "1687162679620597",
+      "url": "https://www.facebook.com/145245832842598",
+      "en": "2027-01-01T03:01:52.853Z"
+    },
+    "instagram": {
+      "ok": true,
+      "id": "18133837318858003",
+      "url": "https://www.instagram.com/stories/dj.bny.eventos/4064720912414297522",
+      "en": "2027-01-01T03:02:04.195Z"
+    },
+    "tiktok": {
+      "ok": false,
+      "error": "No hay video para esta pieza",
+      "intentos": 1,
+      "en": "2027-01-01T03:02:04.196Z"
+    }
+  }
+}
