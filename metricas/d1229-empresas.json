@@ -2,20 +2,20 @@
   "id": "d1229-empresas",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2027-01-01T06:47:25.762Z",
+  "actualizado": "2027-01-01T13:02:26.855Z",
   "duracion": null,
   "instagram": {
-    "views": 32,
-    "reach": 17,
-    "likes": 0,
+    "views": 41,
+    "reach": 19,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0
+    "total_interactions": 1
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 0,
-    "vistas": 32
+    "interaccionInstagram": 5.26,
+    "vistas": 41
   }
 }
