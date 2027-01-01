@@ -2,23 +2,23 @@
   "id": "r20261231-ultimo",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2027-01-01T08:02:31.433Z",
+  "actualizado": "2027-01-01T14:17:07.114Z",
   "duracion": 14.4,
   "instagram": {
-    "views": 30,
-    "reach": 14,
+    "views": 42,
+    "reach": 21,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3030,
-    "ig_reels_video_view_total_time": 42431
+    "ig_reels_avg_watch_time": 3445,
+    "ig_reels_video_view_total_time": 72348
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 21,
+    "vistoPromedioInstagram": 23.9,
     "interaccionInstagram": 0,
-    "vistas": 30
+    "vistas": 42
   }
 }
