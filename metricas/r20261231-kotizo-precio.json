@@ -2,21 +2,23 @@
   "id": "r20261231-kotizo-precio",
   "marca": "kotizo",
   "formato": "Reel",
-  "actualizado": "2027-01-01T02:47:13.217Z",
+  "actualizado": "2027-01-01T09:01:48.321Z",
   "duracion": 11.9,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_avg_watch_time": 1112,
+    "ig_reels_video_view_total_time": 4450
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "vistoPromedioInstagram": 9.3,
+    "interaccionInstagram": 0,
+    "vistas": 4
   }
 }
