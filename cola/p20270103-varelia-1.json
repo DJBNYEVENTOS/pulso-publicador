@@ -1,0 +1,52 @@
+{
+  "id": "p20270103-varelia-1",
+  "marca": "varelia",
+  "fecha": "2027-01-03",
+  "hora": "19:00",
+  "formato": "Reel",
+  "gancho": "Vas a recomendar a ese fotógrafo. Si algo falla, la pareja te llama a ti.",
+  "texto": "Vas a recomendar a ese fotógrafo. Si algo falla, la pareja te llama a ti.\n\nTu nombre va en cada recomendación. Antes de sumar a alguien nuevo a tu lista de 2027, pregúntale esto:\n\n1. ¿Quién va a estar ese día: tú o alguien de tu equipo?\n2. ¿Qué pasa si te enfermas? ¿Quién te cubre?\n3. ¿Cuántos eventos tomas el mismo día?\n4. ¿A qué hora llegas y cuánto tardas en montar?\n5. ¿Qué incluye tu precio y qué se cobra aparte?\n6. ¿Me compartes tu contrato antes de presentarte a la pareja?\n\nFíjate también en cómo contesta. Si hoy tarda una semana en responderte, imagina el sábado de la boda.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que esté armando su lista.\n\nEn Varelia, los proveedores de cada boda viven en un solo lugar, con tu marca.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+  "textos": {
+    "facebook": "Vas a recomendar a ese fotógrafo. Si algo falla, la pareja te llama a ti.\n\nAntes de sumar a un proveedor nuevo a tu lista de 2027, pregúntale quién va a estar ese día, quién lo cubre si se enferma, cuántos eventos toma en la misma fecha, a qué hora monta, qué se cobra aparte y si te comparte su contrato.\n\nY fíjate en cómo contesta: así va a contestar la semana de la boda.\n\nMándaselo a otra planner que esté armando su lista de proveedores.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "instagram": "Vas a recomendar a ese fotógrafo. Si algo falla, la pareja te llama a ti.\n\nTu nombre va en cada recomendación. Antes de sumar a alguien nuevo a tu lista de 2027, pregúntale esto:\n\n1. ¿Quién va a estar ese día: tú o alguien de tu equipo?\n2. ¿Qué pasa si te enfermas? ¿Quién te cubre?\n3. ¿Cuántos eventos tomas el mismo día?\n4. ¿A qué hora llegas y cuánto tardas en montar?\n5. ¿Qué incluye tu precio y qué se cobra aparte?\n6. ¿Me compartes tu contrato antes de presentarte a la pareja?\n\nFíjate también en cómo contesta. Si hoy tarda una semana en responderte, imagina el sábado de la boda.\n\nGuárdalo para tu próxima boda.\nMándaselo a otra planner que esté armando su lista.\n\nEn Varelia, los proveedores de cada boda viven en un solo lugar, con tu marca.\n\nPrueba 14 días gratis, sin tarjeta 👉 varelia.netlify.app\nVarelia · El centro de operación de tu estudio",
+    "linkedin": "Cada proveedor que una wedding planner recomienda lleva su nombre. Confirmar quién asiste, quién cubre una ausencia, cuántos eventos toma por fecha y qué dice su contrato es una forma sencilla de proteger a la pareja y la reputación del estudio.",
+    "threads": "Planners: ¿qué le preguntan a un proveedor nuevo antes de recomendarlo? La nuestra, sin falta: «si te enfermas ese día, ¿quién te cubre?»",
+    "tiktok": "6 preguntas antes de recomendar a un proveedor. Tu nombre va en cada una 🤍 Guárdalo",
+    "youtube": "Cómo elegir proveedores de boda: 6 preguntas para wedding planners antes de recomendar a alguien."
+  },
+  "hashtags": "#Varelia #WeddingPlannerMexico #WeddingPlannerMorelia #ProveedoresDeBoda #OrganizadoraDeBodas",
+  "titular": "Antes de recomendar a alguien",
+  "subtitulo": "Seis preguntas para un proveedor nuevo. Tu nombre va en cada recomendación.",
+  "cta": "Prueba 14 días gratis",
+  "plantilla": "tip",
+  "guion": "Estilo editorial Varelia: fondo marfil, serif editorial, mucho aire, una idea por escena, detalles finos en dorado; nada saturado. Escena 1: la frase sola, centrada. Escenas 2-5: una pregunta por escena con un filete dorado, como ficha de entrevista. Final: cta y URL. Sin fotos reales.",
+  "escenas": [
+    {
+      "subtitulo": "Pregunta esto antes de recomendarlo",
+      "titular": "Si el fotógrafo falla, te llaman a ti"
+    },
+    {
+      "subtitulo": "Tú, o alguien de tu equipo",
+      "titular": "¿Quién va a estar ese día?"
+    },
+    {
+      "subtitulo": "Con nombre y teléfono",
+      "titular": "Si te enfermas, ¿quién te cubre?"
+    },
+    {
+      "subtitulo": "Y a qué hora llegas a montar",
+      "titular": "¿Cuántos eventos tomas ese día?"
+    },
+    {
+      "subtitulo": "Con lo que incluye y lo que no",
+      "titular": "¿Me compartes tu contrato?"
+    },
+    {
+      "cta": "Prueba 14 días gratis",
+      "final": true,
+      "subtitulo": "Prueba 14 días gratis",
+      "titular": "Mándaselo a otra planner"
+    }
+  ],
+  "estado": "listo"
+}
