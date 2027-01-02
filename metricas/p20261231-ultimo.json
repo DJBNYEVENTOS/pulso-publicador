@@ -2,11 +2,11 @@
   "id": "p20261231-ultimo",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2027-01-01T18:31:55.323Z",
+  "actualizado": "2027-01-02T00:46:41.151Z",
   "duracion": null,
   "instagram": {
-    "views": 34,
-    "reach": 13,
+    "views": 35,
+    "reach": 14,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 7.69,
-    "vistas": 34
+    "interaccionInstagram": 7.14,
+    "vistas": 35
   }
 }
