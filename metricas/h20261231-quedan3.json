@@ -2,7 +2,7 @@
   "id": "h20261231-quedan3",
   "marca": "bny",
   "formato": "Historia",
-  "actualizado": "2027-01-01T21:31:58.657Z",
+  "actualizado": "2027-01-02T03:46:44.573Z",
   "duracion": null,
   "instagram": {
     "views": 40,
@@ -14,5 +14,6 @@
   "derivados": {
     "interaccionInstagram": 2.7,
     "vistas": 40
-  }
+  },
+  "vacio": true
 }
