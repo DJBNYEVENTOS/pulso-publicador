@@ -2,23 +2,23 @@
   "id": "r1230-manana",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2027-01-02T02:31:56.805Z",
+  "actualizado": "2027-01-02T08:32:24.456Z",
   "duracion": 15.3,
   "instagram": {
-    "views": 34,
-    "reach": 26,
+    "views": 35,
+    "reach": 27,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3327,
-    "ig_reels_video_view_total_time": 86517
+    "ig_reels_avg_watch_time": 3260,
+    "ig_reels_video_view_total_time": 88021
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 21.7,
+    "vistoPromedioInstagram": 21.3,
     "interaccionInstagram": 0,
-    "vistas": 34
+    "vistas": 35
   }
 }
