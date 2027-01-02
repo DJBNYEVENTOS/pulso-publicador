@@ -2,11 +2,11 @@
   "id": "p20270101-tuyo",
   "marca": "bny",
   "formato": "Post",
-  "actualizado": "2027-01-01T19:02:08.799Z",
+  "actualizado": "2027-01-02T01:17:04.706Z",
   "duracion": null,
   "instagram": {
-    "views": 0,
-    "reach": 0,
+    "views": 35,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -15,6 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "vistas": 0
+    "interaccionInstagram": 0,
+    "vistas": 35
   }
 }
