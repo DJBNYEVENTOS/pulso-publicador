@@ -2,7 +2,7 @@
   "id": "h20261231-varelia-precio",
   "marca": "varelia",
   "formato": "Historia",
-  "actualizado": "2027-01-01T21:02:05.457Z",
+  "actualizado": "2027-01-02T03:16:56.711Z",
   "duracion": null,
   "instagram": {
     "views": 1,
@@ -13,5 +13,6 @@
   "facebook": {},
   "derivados": {
     "vistas": 1
-  }
+  },
+  "vacio": true
 }
