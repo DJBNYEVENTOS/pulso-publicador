@@ -2,11 +2,11 @@
   "id": "p20261231-inv-precio",
   "marca": "invitaciones",
   "formato": "Post",
-  "actualizado": "2027-01-01T22:16:55.901Z",
+  "actualizado": "2027-01-02T04:31:37.905Z",
   "duracion": null,
   "instagram": {
-    "views": 53,
-    "reach": 29,
+    "views": 59,
+    "reach": 34,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -15,7 +15,7 @@
   },
   "facebook": {},
   "derivados": {
-    "interaccionInstagram": 6.9,
-    "vistas": 53
+    "interaccionInstagram": 5.88,
+    "vistas": 59
   }
 }
