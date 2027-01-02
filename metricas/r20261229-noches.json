@@ -2,23 +2,23 @@
   "id": "r20261229-noches",
   "marca": "bny",
   "formato": "Reel",
-  "actualizado": "2027-01-02T13:49:47.780Z",
+  "actualizado": "2027-01-02T20:04:43.929Z",
   "duracion": 30.4,
   "instagram": {
-    "views": 54,
-    "reach": 36,
+    "views": 57,
+    "reach": 38,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3815,
-    "ig_reels_video_view_total_time": 148787
+    "ig_reels_avg_watch_time": 3742,
+    "ig_reels_video_view_total_time": 153435
   },
   "facebook": {},
   "derivados": {
-    "vistoPromedioInstagram": 12.5,
+    "vistoPromedioInstagram": 12.3,
     "interaccionInstagram": 0,
-    "vistas": 54
+    "vistas": 57
   }
 }
