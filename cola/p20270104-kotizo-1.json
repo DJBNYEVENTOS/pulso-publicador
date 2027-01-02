@@ -1,0 +1,52 @@
+{
+ "id": "p20270104-kotizo-1",
+ "marca": "kotizo",
+ "fecha": "2027-01-04",
+ "hora": "20:30",
+ "formato": "Reel",
+ "gancho": "«¿Cuánto la taquiza?» ¿Para 30 o para 300?",
+ "texto": "Te escriben: «¿Cuánto la taquiza?»\n\nY tú pensando: ¿para 30 o para 300? ¿Aquí o en un rancho a una hora?\n\nSi das un precio al aire, pierdes de dos formas: te quedas corto y trabajas de más, o te vas alto y ya no contestan.\n\nCopia este mensaje y tenlo a la mano:\n\n«¡Claro que sí! Para darte tu precio exacto, dime:\n1. ¿Para cuántas personas?\n2. ¿Qué día y a qué hora se sirve?\n3. ¿En qué lugar es?\n4. ¿Qué guisos o carnes quieres?\n5. ¿Con meseros y desechables, o solo la comida?»\n\nUn solo mensaje tuyo en lugar de diez mensajes de ida y vuelta.\n\nY si no quieres ni copiarlo: con un cotizador, tu cliente elige todo eso solo, con tus precios, y la cotización te llega completa a WhatsApp.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+ "textos": {
+  "facebook": "«¿Cuánto la taquiza?» Y tú pensando: ¿para 30 o para 300?\n\nAntes de dar un precio al aire, pregunta cinco cosas en un solo mensaje: cuántas personas, qué día y a qué hora se sirve, en qué lugar, qué guisos y si va con meseros y desechables.\n\nGuárdalo, o mándaselo a ese amigo que hace taquizas y contesta precios hasta en domingo.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "instagram": "Te escriben: «¿Cuánto la taquiza?»\n\nY tú pensando: ¿para 30 o para 300? ¿Aquí o en un rancho a una hora?\n\nSi das un precio al aire, pierdes de dos formas: te quedas corto y trabajas de más, o te vas alto y ya no contestan.\n\nCopia este mensaje y tenlo a la mano:\n\n«¡Claro que sí! Para darte tu precio exacto, dime:\n1. ¿Para cuántas personas?\n2. ¿Qué día y a qué hora se sirve?\n3. ¿En qué lugar es?\n4. ¿Qué guisos o carnes quieres?\n5. ¿Con meseros y desechables, o solo la comida?»\n\nUn solo mensaje tuyo en lugar de diez mensajes de ida y vuelta.\n\nY si no quieres ni copiarlo: con un cotizador, tu cliente elige todo eso solo, con tus precios, y la cotización te llega completa a WhatsApp.\n\nGuárdalo para tu próximo cliente.\nSíguenos para más ideas que te regresan tus noches.\n\nQuiero mi cotizador 👉 kotizo-app.netlify.app\nTus clientes cotizan solos.",
+  "linkedin": "Un precio dado sin datos casi siempre sale mal: o te quedas corto o el cliente se va. En banquetes y taquizas, cinco preguntas ordenan la cotización desde el primer mensaje: personas, fecha y hora, lugar, menú y servicio.",
+  "threads": "Si haces taquizas o banquetes: ¿qué es lo primero que preguntas cuando te escriben «¿cuánto la taquiza?» y nada más? Nosotros empezaríamos por cuántas personas.",
+  "tiktok": "«¿Cuánto la taquiza?» ¿Para 30 o para 300? 🌮 5 preguntas en un solo mensaje antes de dar precio. Guárdalo",
+  "youtube": "Cómo cotizar una taquiza por WhatsApp: 5 preguntas antes de dar tu precio."
+ },
+ "hashtags": "#Kotizo #Taquizas #Banquetes #NegociosMorelia #EmprendedoresMichoacan",
+ "titular": "¿Taquiza para 30 o para 300?",
+ "subtitulo": "Cinco preguntas que caben en un solo mensaje, antes de dar precio.",
+ "cta": "Quiero mi cotizador",
+ "plantilla": "impacto",
+ "guion": "Estilo Kotizo (#181E2E, #E6016E, #F5F6F9; Young Serif / Figtree). Fondo oscuro, texto grande, una idea por escena, acentos en rosa. Escena 1: burbuja de chat con la pregunta y los números 30 y 300 en contraste. Escenas 2-4: preguntas que se palomean. Escena 5: el mensaje completo armado. Final: cta y URL. Sin fotos reales.",
+ "escenas": [
+  {
+   "subtitulo": "¿Para 30 o para 300?",
+   "titular": "«¿Cuánto la taquiza?»"
+  },
+  {
+   "subtitulo": "Pregunta 1 y 2, con la hora de servir",
+   "titular": "¿Cuántas personas y qué día?"
+  },
+  {
+   "subtitulo": "No es lo mismo aquí que a una hora",
+   "titular": "¿En qué lugar?"
+  },
+  {
+   "subtitulo": "Ahí cambia tu precio",
+   "titular": "¿Qué guisos? ¿Con meseros?"
+  },
+  {
+   "subtitulo": "Guárdalo y cópialo",
+   "titular": "Todo en un solo mensaje"
+  },
+  {
+   "cta": "Quiero mi cotizador",
+   "final": true,
+   "subtitulo": "Quiero mi cotizador",
+   "titular": "O deja que coticen solos"
+  }
+ ],
+ "estado": "listo"
+}
